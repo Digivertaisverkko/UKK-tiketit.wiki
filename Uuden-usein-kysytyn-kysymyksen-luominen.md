@@ -1,0 +1,20 @@
+Kun opettaja haluaa lisätä uuden usein kysytyn kysymyksen (UKK), niin se onnistuu painamalla “**Uusi UKK**” -nappia aloitusnäkymässä. Tämä toiminto on käytettävissä **ainoastaan** opettajilla. Napin painaminen aukaisee käyttäjälle uuden sivun mihin syötetään usein kysytyn kysymyksen tiedot. 
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/b22d89af-5c87-4d0e-b0be-a77165c0bd1d)
+
+Uuden UKK:n luomiseen tarvitsee täyttää _vähintään_ kolme eri tekstikenttää: 
+1. Otsikko 
+2. Kysymys
+3. Vastaus
+
+Näiden lisäksi opettaja on voinut lisätä kysymyslomakkeelle lisäkenttiä. Lisäkenttiä voi olla useampia. Lisäkentällä voi olla myös ohjeteksti lisäkentän ohessa, johon opettaja on mahdollisesti kirjoittanut ohjeistuksen kenttään vastaamiseksi. Lisäkentälle on myös voitu asettaa valmiiksi eri vastausvaihtoehtoja, mutta näistä huolimatta kysymyslomakkeelle voi antaa vapaasti minkä tahansa vastauksen. Uuden UKK:n luomisen yhteydessä yksikään lisäkenttä ei ole pakollinen täyttää missään tilanteessa, vaikka kurssin asetuksissa ne olisivatkin merkitty pakolliseksi.
+
+Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla: 
+
+Kysymykseen voi myös lisätä liitetiedostoja painamalla "**Liitä tiedostoja**" -nappia. Tästä lisää sivulla [Liitetiedostojen lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen).
+
+Uusi UKK lähetetään painamalla “**Julkaise**” nappia, kunhan käyttäjä on laittanut sisältöä vaadittuihin tekstikenttiin. Kun uusi UKK on lähetetty, niin käyttäjä ohjataan takaisin aloitusnäkymään.
+
+***
+
+Vaihtoehtoinen tapa tehdä uusi UKK on käyttää pohjana opiskelijan aiemmin kysymää kysymystä. Tämä tapahtuu avaamalla haluttu opiskelijan kysymä kysymys ja painamalla ”**Kopioi UKK:ksi**” -nappia. Tästä lisää sivulla . Tämän jälkeen käyttäjä ohjataan uuden UKK:n luomisnäkymään, jossa on täytettynä valmiiksi UKK:n kentät alkuperäisillä kysymyksen tiedoilla, pois lukien nimitiedot. Lisäksi näkymän alaosaan tulee esille alkuperäinen kysymys kommentteineen. Alkuperäisen kysymyksen kysyjän nimitietoja **ei liitetän mitenkään** uuteen UKK:hon, joka on kaikille näkyvissä. Tämä toimenpide **ei poista alkuperäistä kysymystä** järjestelmästä.
