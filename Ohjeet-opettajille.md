@@ -1,36 +1,3 @@
-# 1. Aloitusnäkymä
-
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/8ff28c57-c8a4-4fdc-b1af-4d1cca0f4bc1)
-
-Kun käyttäjä käynnistää järjestelmän, niin käyttäjä ohjataan automaattisesti oikean kurssin aloitusnäkymään. Eli sen kurssin, johon järjestelmä on lisätty ulkoisena työkaluna. Kyseisessä näkymässä näkyvät **kurssilla esitetyt kysymykset**, kurssilla **usein kysytyt kysymykset** sekä ohjeet ja linkki palautteen antamista varten. Kurssilla esitetyt kysymykset ovat opiskelijoiden lähettämiä kysymyksiä, kun taas usein kysytyt kysymykset ovat opettajien itsensä lisäämiä kysymyksiä sisältäen vastauksen niihin.
-
-Aloitusnäkymän listassa näkyvät esitetyt kysymykset koostuvat neljästä sarakkeesta: 
-1. Kysymyksen senhetkinen tila
-2. Kysymyksen otsikko
-3. Kysymyksen lähettäjä
-4. Päivämäärä, jolloin kysymys on luotu
-
-Alemmassa listassa näkyvät usein kysytyt kysymykset koostuvat kolmesta sarakkeesta:
-1. Kysymyksen otsikko
-2. Päivämäärä, jolloin kysymys on lisätty
-3. Kysymyksen tyyppi
-
-Sarakkeen otsikkoa klikkaamalla käyttäjä voi päättää, että minkä perusteella kysymykset järjestetään listassa. Yksittäisten kysymysten lista on oletuksena järjestetty kysymyksen alkuperäisen luontipäivämäärän mukaan. Usein kysyttyjen kysymysten lista on oletuksena järjestetty kysymyksen tyypin perusteella.
-
-Yksittäisen kysymyksen sekä usein kysytyn kysymyksen saa auki, kun halutun kysymyksen otsikkoa klikkaa listassa.
-
-Käyttöliittymän oikeassa yläkulmassa on painike ”**Avaa uudessa välilehdessä**”, joka avaa järjestelmän uuteen välilehteen pitäen käyttäjän kirjautuneena sekä avaamalla saman sivun, jossa käyttäjä oli painiketta painaessa. Tämä ominaisuus on tarkoitettu helpottamaan tilanteita, jossa Moodlessa oleva upotus ei varaa riittävästi tilaa järjestelmän sujuvaa käyttöä varten.
-
-# 2. Yksittäisen kysymyksen näkymä
-
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/c0525a3a-203b-49f5-b90e-08097482295a)
-
-Kun on klikannut haluttua kysymystä, niin ruudulle avautuu kyseisen kysymyksen tarkemmat tiedot. Sivulla näkyvät kysymyksen otsikko, tila ja viesti. Näiden tietojen alapuolella on kysymykseen liittyvä viestiketju kysymyksen kysyneen opiskelijan ja kurssin opettajien välillä. Kommenteissa opettaja voi **kommentoida**, **pyytää lisätietoa** tai tarjota **ratkaisuehdotuksen** kysymykseen. Nämä näkyvät yllä olevassa kuvassa valintapainikkeina kommenttikentän alapuolella.
-
-Yllä olevassa kuvassa näkyy korostettuna opettajan antama ratkaisuehdotus opiskelijan kysymykseen. Kommenttien alapuolella on tekstinsyöttöä varten laatikko uuden kommentin lisäämistä varten. Näkymässä on myös ”**Alkuun**” painike, jolla pääsee kurssin päänäkymään. Lisäksi opettajien näkymästä löytyy ”**Kopioi UKK:ksi**” painike, jonka avulla opettaja voi tehdä opiskelijan kysymyksestä uuden usein kysytyn kysymyksen. Painike avaa uuden usein kysytyn kysymyksen luontinäkymän, jossa kentät on esitetäytetty opiskelijan lähettämän kysymyksen tiedoilla sekä valmiiksi valittuna vastauksena viimeisin opettajan tarjoama ratkaisuehdotus. Näkymässä näkyy myös koko alkuperäinen kysymys kommentteineen, joten opettajan on helpompi palata takaisin alkuperäisen kysymyksen tietoihin vaihtamatta näkymää erikseen. Alkuperäisen kysymyksen kysyjän ja vastauksen antaneen opettajan nimeä ei julkaista uuden usein kysytyn kysymyksen yhteydessä.
-
-Kysymyksen kysyjälle on näkyvillä painikkeet ”**Muokkaa**” ja ”**Poista**”. Muokkaaminen avaa näkymän, jossa kysymyksen sisältöä voi muokata vapaasti, pois lukien liitetiedostojen lisääminen ja poistaminen. Poista painikkeella luodun kysymyksen voi poistaa, jos kysymykseen ei ole lisätty kommentteja.
-
 # 6. Kurssin asetukset
 
 Opettajien näkymässä pääsee aloitusnäkymän kautta kurssin asetusnäkymään painamalla hammasratasikonia oikeasta yläkulmasta.
