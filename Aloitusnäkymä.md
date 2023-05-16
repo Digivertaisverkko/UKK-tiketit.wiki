@@ -28,4 +28,4 @@ Yksittäisen kysymyksen sekä UKK:n saa auki, kun halutun kysymyksen otsikkoa kl
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/4c25b849-d4d4-4675-bde4-7d0dde7758d2)
 
-Kysymysten arkistoimisesta lisää sivulla .
+Kysymysten arkistoimisesta lisää sivulla [Yksittäisen kysymyksen näkymä (opettajat)](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4-(opettajat)).
