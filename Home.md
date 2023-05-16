@@ -1,1 +1,18 @@
-Welcome to the UKK-tiketit wiki!
+# UKK-tiketit
+
+UKK-tiketit on järjestelmä, jonka tarkoituksena on tarjota opiskelijoille mahdollisimman matalan kynnyksen väylä kysyä kurssiin liittyviä kysymyksiä opettajilta. Jokainen lähetetty kysymys toimitetaan ainoastaan kaikille kurssin opettajille, jotka voivat sitten vastata kysymykseen joko yleisesti kommentoiden, pyytäen lisätietoa tai tarjoamalla ratkaisuehdotuksen.
+
+Tämän lisäksi järjestelmän avulla opettajat voivat luoda usein kysyttyjä kysymyksiä vastauksineen kurssille, jotka ovat näkyvillä kaikille kurssin osallistujille. Tämä mahdollistaa sen, että opettajat voivat helposti tarjota vastauksia kurssilla eniten askarruttaviin kysymyksiin, ja opiskelijat löytävät ne mahdollisimman helposti.
+
+Järjestelmä mahdollistaa myös opettajille helpon tavan seurata opiskelijoiden tekemien kysymysten tilaa. Eli järjestelmä kokoaa kaikki opiskelijoiden luomat kysymykset yhteen paikkaan, josta kaikki opettajat löytävät ne helposti. He voivat myös nähdä helposti, jos joku on jo vastannut johonkin kysymykseen tai jos on tullut uusia kysymyksiä, joihin ei ole vielä vastattu ollenkaan. Näin vältetään päällekkäiset vastaukset ja varmistetaan samalla, että jokaiselle opiskelijalle on vastattu.
+
+Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
+* Opiskelijoille ja opettajille mahdollisuus lukea kysymyksiä. Kysymyksiin voi liittää myös liitetiedostoja. Kysymyksen kysyjä voi myös muokata kysymystään jälkikäteen sekä poistaa sen halutessaan, jos kysymykseen ei ole lisätty kommentteja.
+* Opiskelijoille mahdollisuus lähettää kysymys kurssin opettajille. Kysymys on näkyvillä ainoastaan kurssin opettajille, eli muut kurssin opiskelijat eivät voi nähdä toistensa kysymyksiä. Opettajat sen sijaan näkevät kaikkien kurssin osallistujien kysymykset.
+* Opettajille mahdollisuus vastata opiskelijan kysymykseen yleisesti kommentoiden, pyytäen lisätietoa tai tarjoamalla ratkaisuehdotuksen. Opiskelijoille on ainoastaan mahdollista lisätä vastaus.
+* Opettajille mahdollisuuden lisätä usein kysytyn kysymyksen, joka on näkyvillä kaikille kurssille osallistujille. Usein kysytyn kysymyksen voi luoda joko tyhjästä, tai vaihtoehtoisesti käyttää opiskelijan luomaa kysymystä pohjana. Opettajat voivat myös muokata ja poistaa usein kysyttyjä kysymyksiä.
+* Opettajat voivat lisätä haluamiaan lisäkysymyksiä kysymyslomakkeelle ja asettaa niihin vastausvaihtoehtoja.
+* Järjestelmässä on tuki usealle eri käyttöliittymän kielelle. Tällä hetkellä tuettuna on suomi ja englanti.
+* Järjestelmä lähettää automaattisesti sähköposti-ilmoituksia.
+* Kysymyksen tila on toteutettu, eli tila seuraa kysymyksen reaaliaikaista tilaa.
+* Järjestelmään voi kirjautua käyttämällä järjestelmää Moodlen kautta ulkoisena työkaluna, jolloin käyttäjien ei tarvitse luoda ja muistaa omia henkilökohtaisia tunnuksiaan, vaan tunnistautumiseen käytetään Moodlesta saatuja tietoja. Tämän lisäksi järjestelmä ohjaa käyttäjän oikealle kurssialueelle automaattisesti.
