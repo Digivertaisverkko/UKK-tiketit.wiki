@@ -17,7 +17,7 @@ Järjestelmässä on toteutettuna monipuoliset ominaisuudet omaava tekstinsyött
 
 Lisäksi käyttäjä voi liittää leikepöydältä pienen kuvan tekstinsyöttökenttään. Jos kuva (tai useampi kuva samassa viestissä) on liian iso, niin tekstinsyöttökentän alapuolelle tulee virheviesti ja viestiä ei voi lähettää ennen kuin käyttäjä on poistanut liian ison kuvan viestistä.
 
-# Lähdekoodin lisääminen kommenttiin
+# Lähdekoodin lisääminen
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/3b687007-a92a-4a76-b5f3-d5c219912348)
 
