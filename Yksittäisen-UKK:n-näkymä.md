@@ -13,6 +13,6 @@ Näkymässä on ”**Kopioi linkki**” -nappi oikeassa yläkulmassa, jonka avul
 
 ***
 
-Opettajille on myös näkyvillä ”**Muokkaa**” painike, joka avaa uuden UKK:n luontinäkymän, jossa on kentät valmiiksi täytettynä muokattavan UKK:n tiedoilla. Näkymästä löytyy myös ”**Poista**” painike, jonka avulla avattu yksittäinen UKK voidaan poistaa.
+**Opettajille** on myös näkyvillä ”**Muokkaa**” painike, joka avaa uuden UKK:n luontinäkymän, jossa on kentät valmiiksi täytettynä muokattavan UKK:n tiedoilla. Näkymästä löytyy myös ”**Poista**” painike, jonka avulla avattu yksittäinen UKK voidaan poistaa.
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/128ac94b-5c21-4dcb-a607-63000fba905f)
