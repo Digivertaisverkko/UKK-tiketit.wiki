@@ -1,0 +1,5 @@
+Järjestelmä tukee erillisten liitetiedostojen lisäämistä uusiin kysymyksiin, uusiin usein kysyttyihin kysymyksiin sekä yksittäisiin kommentteihin. Liitetiedostojen lisääminen onnistuu painamalla viestikentän alapuolella olevaa ”**Liitä tiedostoja**” -nappia. Yhden liitetiedoston kokorajoite on 100 megatavua ja liitteitä voi lisätä useampia.
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/da07fc70-ba2b-48d3-9670-8418ee2dd196)
+
+Lisätyt liitetiedostot listataan "**Liitä tiedostoja**" -napin alapuolelle. Listassa näkyy liitetiedoston nimi ja koko. Listassa on myös erillinen x-painike liitetiedoston poistamiseksi, joka on käytettävissä ainoastaan uuden kysymyksen, kommentin tai UKK:n luomisen yhteydessä. Viestin lähettämisen jälkeen liitteitä ei voi enää lisätä eikä poistaa, eli esimerkiksi kysymyksen muokkaamisen yhteydessä liitetiedostoja ei voi enää poistaa.
