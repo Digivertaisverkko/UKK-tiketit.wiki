@@ -8,6 +8,8 @@ Uuden kysymyksen luomiseen tarvitsee täyttää VÄHINTÄÄN kaksi eri tekstiken
 
 Näiden lisäksi opettaja on voinut lisätä kysymyslomakkeelle useampia lisäkenttiä. Lisäkenttiä voi olla useampia ja jotkin niistä voivat olla pakollisia (merkitty *-merkillä). Lisäkentällä voi olla myös ohjeteksti lisäkentän ohessa, johon opettaja on mahdollisesti kirjoittanut ohjeistuksen kenttään vastaamiseksi. Lisäkentälle on myös voitu asettaa valmiiksi eri vastausvaihtoehtoja, mutta näistä huolimatta kysymyslomakkeelle voi antaa vapaasti minkä tahansa vastauksen.
 
+Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla: 
+
 Kysymykseen voi myös lisätä liitetiedostoja. Tästä lisää sivulla: 
 
 Kysymys lähetetään painamalla “**Lähetä opettajille**” nappia, kunhan käyttäjä on laittanut sisältöä vaadittuihin tekstikenttiin. Kun uusi kysymys on lähetetty, niin käyttäjä ohjataan takaisin aloitusnäkymään ja opettajille lähtee automaattisesti sähköposti-ilmoitus uudesta kysymyksestä.
