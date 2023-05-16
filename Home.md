@@ -1,3 +1,5 @@
+# Järjestelmä yleisesti
+
 UKK-tiketit on järjestelmä, jonka tarkoituksena on tarjota opiskelijoille mahdollisimman matalan kynnyksen väylä kysyä kurssiin liittyviä kysymyksiä opettajilta. Jokainen lähetetty kysymys toimitetaan ainoastaan kaikille kurssin opettajille, jotka voivat sitten vastata kysymykseen joko yleisesti kommentoiden, pyytäen lisätietoa tai tarjoamalla ratkaisuehdotuksen.
 
 Tämän lisäksi järjestelmän avulla opettajat voivat luoda usein kysyttyjä kysymyksiä vastauksineen kurssille, jotka ovat näkyvillä kaikille kurssin osallistujille. Tämä mahdollistaa sen, että opettajat voivat helposti tarjota vastauksia kurssilla eniten askarruttaviin kysymyksiin, ja opiskelijat löytävät ne mahdollisimman helposti.
@@ -14,3 +16,9 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 * Järjestelmä lähettää automaattisesti sähköposti-ilmoituksia.
 * Kysymyksen tila on toteutettu, eli tila seuraa kysymyksen reaaliaikaista tilaa.
 * Järjestelmään voi kirjautua käyttämällä järjestelmää Moodlen kautta ulkoisena työkaluna, jolloin käyttäjien ei tarvitse luoda ja muistaa omia henkilökohtaisia tunnuksiaan, vaan tunnistautumiseen käytetään Moodlesta saatuja tietoja. Tämän lisäksi järjestelmä ohjaa käyttäjän oikealle kurssialueelle automaattisesti.
+
+# Käyttöliittymä yleisesti
+
+TODO peruspainikkeet ja niiden sijainnit "Alkuun"
+TODO Kielen vaihtaminen
+TODO Päävalikko
