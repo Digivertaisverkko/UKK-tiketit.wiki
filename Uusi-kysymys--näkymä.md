@@ -2,7 +2,7 @@ Kun käyttäjä haluaa lisätä uuden kysymyksen, niin se onnistuu painamalla �
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/730fbbe4-170b-4b9a-a122-fe060c1415fd)
 
-Uuden kysymyksen luomiseen tarvitsee täyttää VÄHINTÄÄN kaksi eri tekstikenttää: 
+Uuden kysymyksen luomiseen tarvitsee täyttää _vähintään_ kaksi eri tekstikenttää: 
 1. Otsikko 
 2. Viesti
 
