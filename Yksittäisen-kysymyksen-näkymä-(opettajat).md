@@ -1,7 +1,21 @@
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/c0525a3a-203b-49f5-b90e-08097482295a)
+Yksittäisen kysymyksen saa auki, kun klikkaa hiirellä haluttua kohdetta "Kurssilla esitetyt kysymykset" -listalta aloitusnäkymässä.
 
-Kun on klikannut haluttua kysymystä, niin ruudulle avautuu kyseisen kysymyksen tarkemmat tiedot. Sivulla näkyvät kysymyksen otsikko, tila ja viesti. Näiden tietojen alapuolella on kysymykseen liittyvä viestiketju kysymyksen kysyneen opiskelijan ja kurssin opettajien välillä. Kommenteissa opettaja voi **kommentoida**, **pyytää lisätietoa** tai tarjota **ratkaisuehdotuksen** kysymykseen. Nämä näkyvät yllä olevassa kuvassa valintapainikkeina kommenttikentän alapuolella.
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/9ef4d936-8d15-41a5-a6ad-ec4e9aaf62a0)
 
-Yllä olevassa kuvassa näkyy korostettuna opettajan antama ratkaisuehdotus opiskelijan kysymykseen. Kommenttien alapuolella on tekstinsyöttöä varten laatikko uuden kommentin lisäämistä varten. Näkymässä on myös ”**Alkuun**” painike, jolla pääsee kurssin päänäkymään. Lisäksi opettajien näkymästä löytyy ”**Kopioi UKK:ksi**” painike, jonka avulla opettaja voi tehdä opiskelijan kysymyksestä uuden usein kysytyn kysymyksen. Painike avaa uuden usein kysytyn kysymyksen luontinäkymän, jossa kentät on esitetäytetty opiskelijan lähettämän kysymyksen tiedoilla sekä valmiiksi valittuna vastauksena viimeisin opettajan tarjoama ratkaisuehdotus. Näkymässä näkyy myös koko alkuperäinen kysymys kommentteineen, joten opettajan on helpompi palata takaisin alkuperäisen kysymyksen tietoihin vaihtamatta näkymää erikseen. Alkuperäisen kysymyksen kysyjän ja vastauksen antaneen opettajan nimeä ei julkaista uuden usein kysytyn kysymyksen yhteydessä.
+Tämän jälkeen aukeaa näkymä, jossa näkyy __vähintään__ seuraavat tiedot:
+1. Otsikko
+2. Viesti
 
-Kysymyksen kysyjälle on näkyvillä painikkeet ”**Muokkaa**” ja ”**Poista**”. Muokkaaminen avaa näkymän, jossa kysymyksen sisältöä voi muokata vapaasti, pois lukien liitetiedostojen lisääminen ja poistaminen. Poista painikkeella luodun kysymyksen voi poistaa, jos kysymykseen ei ole lisätty kommentteja.
+Lisäksi opettaja on voinut lisätä kysymyslomakkeelle lisäkenttiä, joiden tiedot näkyvät otsikon ja viestin välissä.
+
+Kysymyksen tietojen alapuolella on kysymykseen liittyvä viestiketju kysymyksen kysyneen opiskelijan ja kurssin opettajien välillä. Kommenteissa opettaja voi **kommentoida**, **pyytää lisätietoa** tai tarjota **ratkaisuehdotuksen** kysymykseen. Nämä näkyvät yllä olevassa kuvassa valintapainikkeina kommenttikentän alapuolella. Alla olevassa kuvassa näkyy korostettuna opettajan antama ratkaisuehdotus opiskelijan kysymykseen.
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/a0c1e7a9-6487-4ce7-87d1-a17a96b3e553)
+
+Kysymyksen kysyjälle on näkyvillä painikkeet ”**Muokkaa**” ja ”**Poista**”. Muokkaaminen avaa näkymän, jossa kysymyksen sisältöä voi muokata vapaasti, pois lukien liitetiedostojen poistaminen. Poista painikkeella luodun kysymyksen voi poistaa, jos kysymykseen ei ole lisätty kommentteja. Opettajien näkymästä löytyy ”**Kopioi UKK:ksi**” painike, jonka avulla opettaja voi tehdä opiskelijan kysymyksestä uuden UKK:n. Painike avaa uuden UKK:n luontinäkymän, jossa kentät on esitetäytetty opiskelijan lähettämän kysymyksen tiedoilla sekä valmiiksi valittuna vastauksena viimeisin opettajan tarjoama ratkaisuehdotus. Näkymässä näkyy myös koko alkuperäinen kysymys kommentteineen, joten opettajan on helpompi palata takaisin alkuperäisen kysymyksen tietoihin vaihtamatta näkymää erikseen. Alkuperäisen kysymyksen kysyjän ja vastauksen antaneen opettajan nimeä ei julkaista uuden usein kysytyn kysymyksen yhteydessä.
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/35e25b43-a1af-4e56-8121-be6ad1b007c4)
+
+Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen).
+
+Kysymykseen voi myös lisätä liitetiedostoja painamalla "**Liitä**" -nappia. Tästä lisää sivulla [Liitetiedostojen lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen).
