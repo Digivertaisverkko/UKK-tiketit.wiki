@@ -8,7 +8,7 @@ Uuden kysymyksen luomiseen tarvitsee täyttää _vähintään_ kaksi eri tekstik
 
 Näiden lisäksi opettaja on voinut lisätä kysymyslomakkeelle lisäkenttiä. Lisäkenttiä voi olla useampia ja jotkin niistä voivat olla pakollisia (merkitty *-merkillä). Lisäkentällä voi olla myös ohjeteksti lisäkentän ohessa, johon opettaja on mahdollisesti kirjoittanut ohjeistuksen kenttään vastaamiseksi. Lisäkentälle on myös voitu asettaa valmiiksi eri vastausvaihtoehtoja, mutta näistä huolimatta kysymyslomakkeelle voi antaa vapaasti minkä tahansa vastauksen.
 
-Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla: 
+Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen).
 
 Kysymykseen voi myös lisätä liitetiedostoja painamalla "**Liitä tiedostoja**" -nappia. Tästä lisää sivulla [Liitetiedostojen lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen).
 
