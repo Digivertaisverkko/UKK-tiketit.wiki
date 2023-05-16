@@ -3,6 +3,7 @@
 2. --
 3. [Yksittäisen UKK:n näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4)
 4. [Uusi kysymys näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uusi-kysymys-n%C3%A4kym%C3%A4)
+5. --
 * [Kysymyksen tila](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kysymyksen-tila)
 * [Liitetiedoston lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen)
 * [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen)
@@ -13,6 +14,8 @@
 3. [Yksittäisen UKK:n näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4)
 4. [Uusi kysymys näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uusi-kysymys-n%C3%A4kym%C3%A4)
 5. [Uuden usein kysytyn kysymyksen luominen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uuden-usein-kysytyn-kysymyksen-luominen)
+6. --
+7. [Kurssin asetukset](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kurssin-asetukset)
 * [Kysymyksen tila](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kysymyksen-tila)
 * [Liitetiedoston lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen)
 * [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen)
