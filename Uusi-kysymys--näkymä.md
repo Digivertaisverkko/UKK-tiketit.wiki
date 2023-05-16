@@ -10,6 +10,6 @@ Näiden lisäksi opettaja on voinut lisätä kysymyslomakkeelle useampia lisäke
 
 Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla: 
 
-Kysymykseen voi myös lisätä liitetiedostoja painamalla "**Liitä tiedostoja**" -nappia. Tästä lisää sivulla: 
+Kysymykseen voi myös lisätä liitetiedostoja painamalla "**Liitä tiedostoja**" -nappia. Tästä lisää sivulla [Liitetiedostojen lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen).
 
 Kysymys lähetetään painamalla “**Lähetä opettajille**” nappia, kunhan käyttäjä on laittanut sisältöä vaadittuihin tekstikenttiin. Kun uusi kysymys on lähetetty, niin käyttäjä ohjataan takaisin aloitusnäkymään ja opettajille lähtee automaattisesti sähköposti-ilmoitus uudesta kysymyksestä.
