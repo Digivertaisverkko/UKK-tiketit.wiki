@@ -19,6 +19,6 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 
 # Käyttöliittymä yleisesti
 
-TODO peruspainikkeet ja niiden sijainnit "Alkuun"
-TODO Kielen vaihtaminen
-TODO Päävalikko
+* TODO peruspainikkeet ja niiden sijainnit "Alkuun"
+* TODO Kielen vaihtaminen
+* TODO Päävalikko
