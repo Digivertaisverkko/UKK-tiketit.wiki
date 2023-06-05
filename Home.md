@@ -22,3 +22,4 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 * TODO peruspainikkeet ja niiden sijainnit "Alkuun"
 * TODO Kielen vaihtaminen
 * TODO Päävalikko
+* GDPR lupa
