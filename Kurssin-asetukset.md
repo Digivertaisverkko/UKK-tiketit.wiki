@@ -21,3 +21,11 @@ Yksittäisen lisäkentän asetusnäkymässä opettajat voivat lisätä lisäkent
 * Pakollinen -checkbox, eli täytyykö kysymyksen luojan täyttää kenttä, jotta tämä voi lähettää kysymyksen
 
 Näiden alapuolelta löytyy ”**Peru**” painike, jolla tehdyt muutokset unohdetaan ja käyttäjä palaa takaisin kurssin asetusnäkymään, sekä ”**Lähetä**” painike, jota painaessa lisäkentän asetukset tallennetaan.
+
+## UKK:iden siirtäminen kurssilta toiselle
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/a61fe1d3-bb4b-43c8-ae3b-fd893ebcefd6)
+
+Kurssille lisätyt UKK:t voi siirtää kurssille toiselle lataamalla UKK:t omalle tietokoneelle JSON-muodossa painamalla "**Lataa tiedostona**" -painiketta, ja lisäämällä kyseisen tiedoston toiselle kurssille sen kurssin asetuksista painamalla "**Lisää tiedostosta**" -painiketta.
+
+Toiminnolla ladataan KAIKKI kurssin UKK:t ja lisätään ne uudelle kurssialueelle. Jos haluat muokata tai poistaa UKK:ita, niin voit tehdä sen muokkaamalla tai poistamalla UKK:n [yksittäisen UKK:n näkymästä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4).
