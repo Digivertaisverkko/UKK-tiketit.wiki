@@ -24,6 +24,7 @@ Kysymyksen kysyjälle on näkyvillä painikkeet ”**Muokkaa**” ja ”**Poista
 
 ***
 
-**Opettaja** voi arkistoida yksittäisen kysymyksen sen jälkeen, kun kysymys on "**ratkaistu**" -tilassa painamalla näkymässä oikeassa yläreunassa olevaa "**Arkistoi**" -nappia. Tämän jälkeen kysymys siirtyy "**Arkistoitu**" -tilaan ja siirtyy opettajien aloitusnäkymässä "**Arkistoidut kysymykset**" -listaan.
+**Opettaja** voi arkistoida yksittäisen kysymyksen painamalla näkymässä oikeassa yläreunassa olevaa "**Ratkaistu**" -nappia. Tämän jälkeen kysymys siirtyy "**Ratkaistu**" -tilaan ja siirtyy opettajien aloitusnäkymässä "**Ratkaistut kysymykset**" -listaan.
 
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/1fe1a4ce-e4f6-43fb-ac0e-22c5b08da232)
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/8e880011-b782-4ffa-aef7-b6e27cc4c333)
+
