@@ -24,8 +24,8 @@ Yksittäisen kysymyksen sekä UKK:n saa auki, kun halutun kysymyksen otsikkoa kl
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/da5b90c1-2b07-420d-8dc4-1a079f539ef2)
 
-**Opettajilla** on myös mahdollisuus arkistoida kysymyksiä, jolloin kysymykset siirtyvät piiloon erilliseen "**Arkistoidut kysymykset**" -listaan. Kyseisen listan saa näkyville aloitusnäkymässä painamlla "**Näytä arkistoidut**" -nappia. Arkistoidut kysymykset -listan saa piiloon painamalla "**Piilota arkistoidut**" -nappia.
+**Opettajilla** on myös mahdollisuus arkistoida kysymyksiä, jolloin kysymykset siirtyvät piiloon erilliseen "**Ratkaistut kysymykset**" -listaan. Kyseisen listan saa näkyville aloitusnäkymässä painamlla "**Näytä ratkaistut**" -nappia. Ratkaistut kysymykset -listan saa piiloon painamalla "**Piilota ratkaistut**" -nappia.
 
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/4c25b849-d4d4-4675-bde4-7d0dde7758d2)
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/6fd561a1-7731-4bb4-a964-1df95f4364ae)
 
 Kysymysten arkistoimisesta lisää sivulla [Yksittäisen kysymyksen näkymä (opettajat)](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4-(opettajat)).
