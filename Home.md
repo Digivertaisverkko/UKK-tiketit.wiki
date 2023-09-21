@@ -1,6 +1,6 @@
 # Järjestelmä yleisesti
 
-UKK-tiketit on järjestelmä, jonka tarkoituksena on tarjota opiskelijoille mahdollisimman matalan kynnyksen väylä kysyä kurssiin liittyviä kysymyksiä opettajilta. Jokainen lähetetty kysymys toimitetaan ainoastaan kaikille kurssin opettajille, jotka voivat sitten vastata kysymykseen joko yleisesti kommentoiden, pyytäen lisätietoa tai tarjoamalla ratkaisuehdotuksen.
+Tukki-tikettijärjestelmän tarkoituksena on tarjota opiskelijoille mahdollisimman matalan kynnyksen väylä kysyä kurssiin liittyviä kysymyksiä opettajilta. Jokainen lähetetty kysymys toimitetaan ainoastaan kaikille kurssin opettajille, jotka voivat sitten vastata kysymykseen joko yleisesti kommentoiden, pyytäen lisätietoa tai tarjoamalla ratkaisuehdotuksen.
 
 Tämän lisäksi järjestelmän avulla opettajat voivat luoda usein kysyttyjä kysymyksiä vastauksineen kurssille, jotka ovat näkyvillä kaikille kurssin osallistujille. Tämä mahdollistaa sen, että opettajat voivat helposti tarjota vastauksia kurssilla eniten askarruttaviin kysymyksiin, ja opiskelijat löytävät ne mahdollisimman helposti.
 
