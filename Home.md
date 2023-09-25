@@ -39,3 +39,5 @@ Valikkoikonin vasemmalla puolella lukee käyttäjän senhetkinen rooli järjeste
 **Uuden välilehden** näkymä on lähes identtinen **upotuksessa** olevan näkymän kanssa. Uuden välilehden näkymässä kurssin nimi on aina esillä jokaisessa näkymässä sekä oikean yläkulman valikkoikoni korvautuu profiili-ikonilla ja roolin lisäksi käyttäjän nimikin on nähtävillä:
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/1a55102f-a4bd-466d-a93c-88602e9a3242)
+
+Aloitusnäkymää lukuun ottamatta jokaisessa näkymässä on "Alkuun"-painike, jota klikkaamalla käyttäjä pääsee takaisin järjestelmän aloitusnäkymään.
