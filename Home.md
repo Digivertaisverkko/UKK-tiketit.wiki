@@ -23,7 +23,7 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 
 Järjestelmän aloitusnäkymä, kun järjestelmän avaa Moodlen kautta. Järjestelmän aloitusnäkymästä lisää sivulla: [Aloitusnäkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Aloitusn%C3%A4kym%C3%A4).
 
-Järjestelmän käyttöliittymän yläreunassa on sininen palkki, jossa vasemman laidan Tukki-logoa klikkaamalla pääsee aina kurssin aloitusnäkymään. Oikeassa laidassa on valikkoikoni, jota klikkaamalla saa auki alla olevan valikon:
+Järjestelmän käyttöliittymän yläreunassa on sininen palkki, jossa vasemman laidan Tukki-logoa klikkaamalla pääsee aina kurssin aloitusnäkymään. Aloitusnäkymään pääsee myös klikkaamalla käyttöliittymästä löytyvää "**Alkuun**"-painiketta. Oikeassa laidassa on valikkoikoni, jota klikkaamalla saa auki alla olevan valikon:
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/e924a507-8fa0-4e8d-84b0-de0329b801da)
 
@@ -39,5 +39,3 @@ Valikkoikonin vasemmalla puolella lukee käyttäjän senhetkinen rooli järjeste
 **Uuden välilehden** näkymä on lähes identtinen **upotuksessa** olevan näkymän kanssa. Uuden välilehden näkymässä kurssin nimi on aina esillä jokaisessa näkymässä sekä oikean yläkulman valikkoikoni korvautuu profiili-ikonilla ja roolin lisäksi käyttäjän nimikin on nähtävillä:
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/1a55102f-a4bd-466d-a93c-88602e9a3242)
-
-Aloitusnäkymää lukuun ottamatta jokaisessa näkymässä on "Alkuun"-painike, jota klikkaamalla käyttäjä pääsee takaisin järjestelmän aloitusnäkymään.
