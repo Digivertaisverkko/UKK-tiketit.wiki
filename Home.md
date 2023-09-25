@@ -21,3 +21,4 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/626dbbf3-8791-476a-89d5-8f81b44f7349)
 
+Järjestelmän aloitusnäkymä, kun järjestelmän avaa Moodlen kautta.
