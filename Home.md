@@ -19,23 +19,17 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 
 # Käyttöliittymä yleisesti
 
+Järjestelmän [Aloitusnäkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Aloitusn%C3%A4kym%C3%A4), kun järjestelmän avaa Moodlen kautta:
+
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/626dbbf3-8791-476a-89d5-8f81b44f7349)
 
-Järjestelmän aloitusnäkymä, kun järjestelmän avaa Moodlen kautta. Järjestelmän aloitusnäkymästä lisää sivulla: [Aloitusnäkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Aloitusn%C3%A4kym%C3%A4).
+Käyttöliittymän yläreunassa on sininen palkki, jossa vasemman laidan Tukki-logoa klikkaamalla pääsee aina kurssin aloitusnäkymään. Aloitusnäkymään pääsee myös klikkaamalla käyttöliittymästä löytyvää "**Alkuun**"-painiketta.
 
-Järjestelmän käyttöliittymän yläreunassa on sininen palkki, jossa vasemman laidan Tukki-logoa klikkaamalla pääsee aina kurssin aloitusnäkymään. Aloitusnäkymään pääsee myös klikkaamalla käyttöliittymästä löytyvää "**Alkuun**"-painiketta. Oikeassa laidassa on valikkoikoni, jota klikkaamalla saa auki alla olevan valikon:
-
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/e924a507-8fa0-4e8d-84b0-de0329b801da)
-
-Kyseisestä valikosta löytyy:
+Oikeassa laidassa on valikkoikoni ja käyttäjän senhetkinen rooli järjestelmän sisällä. Valikkoikonia klikkaamalla avautuu valikko, josta löytyy:
 - Painike järjestelmän avaamiseksi uuteen erilliseen välilehteen. **Ainoastaan upotusnäkymässä.**
 - Kielen vaihtaminen englannin- ja suomen kielen välillä.
 - [Profiilisivu](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Profiilisivu)
 - [Kurssin asetukset](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kurssin-asetukset). **Ainoastaan opettajien näkymässä.**
 - Painike uloskirjautumista varten. **Ainoastaan uuden välilehden näkymässä.**
 
-Valikkoikonin vasemmalla puolella lukee käyttäjän senhetkinen rooli järjestelmän sisällä.
-
-**Uuden välilehden** näkymä on lähes identtinen **upotuksessa** olevan näkymän kanssa. Uuden välilehden näkymässä kurssin nimi on aina esillä jokaisessa näkymässä sekä oikean yläkulman valikkoikoni korvautuu profiili-ikonilla ja roolin lisäksi käyttäjän nimikin on nähtävillä:
-
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/1a55102f-a4bd-466d-a93c-88602e9a3242)
+**Uuden välilehden** näkymä on lähes identtinen **upotuksessa** olevan näkymän kanssa. Uuden välilehden näkymässä kurssin nimi on aina esillä jokaisessa näkymässä sekä oikean yläkulman valikkoikoni korvautuu profiili-ikonilla ja roolin lisäksi käyttäjän nimikin on nähtävillä.
