@@ -19,7 +19,5 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 
 # Käyttöliittymä yleisesti
 
-* TODO peruspainikkeet ja niiden sijainnit "Alkuun"
-* TODO Kielen vaihtaminen
-* TODO Päävalikko
-* GDPR lupa
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/626dbbf3-8791-476a-89d5-8f81b44f7349)
+
