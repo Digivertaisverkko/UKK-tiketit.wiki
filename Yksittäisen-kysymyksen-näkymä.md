@@ -20,8 +20,15 @@ Kysymykseen voi myös lisätä liitetiedostoja painamalla **Liitä tiedostoja** 
 
 ***
 
+Yksittäisen kysymyksen näkymä on **opettajille** hieman erilainen.
+
 **Opettajien näkymästä** löytyy **Kopioi UKK:ksi** painike, jonka avulla opettaja voi tehdä opiskelijan kysymyksestä uuden UKK:n. Painike avaa uuden UKK:n luontinäkymän, jossa kentät on esitetäytetty opiskelijan lähettämän kysymyksen tiedoilla sekä valmiiksi valittuna vastauksena viimeisin opettajan tarjoama ratkaisuehdotus. Näkymässä näkyy myös koko alkuperäinen kysymys kommentteineen, joten opettajan on helpompi palata takaisin alkuperäisen kysymyksen tietoihin vaihtamatta näkymää erikseen. Alkuperäisen kysymyksen kysyjän ja vastauksen antaneen opettajan nimeä ei julkaista uuden usein kysytyn kysymyksen yhteydessä.
 
 **Opettaja** voi arkistoida yksittäisen kysymyksen klikkaamalla näkymässä oikeassa yläreunassa olevaa **Ratkaistu**-painiketta. Tämän jälkeen kysymys siirtyy **Ratkaistu**-tilaan ja siirtyy opettajien aloitusnäkymässä **Ratkaistut kysymykset**-listaan.
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/8e880011-b782-4ffa-aef7-b6e27cc4c333)
+
+**Opettaja** voi valita kommentin tyypin kommenttikentän alapuolelta löytyvästä kolmesta vaihtoehdosta: **Kommentti**, **Lisätietoa tarvitaan** tai **Ratkaisuehdotus**.
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/1da778e7-d52f-4d75-b671-fcc854137efa)
+
