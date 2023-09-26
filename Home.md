@@ -34,4 +34,4 @@ Oikeassa laidassa on valikkoikoni ja käyttäjän senhetkinen rooli järjestelm�
 
 **Uuden välilehden** näkymä on lähes identtinen **upotuksessa** olevan näkymän kanssa. Uuden välilehden näkymässä kurssin nimi on aina esillä jokaisessa näkymässä sekä oikean yläkulman valikkoikoni korvautuu profiili-ikonilla ja roolin lisäksi käyttäjän nimikin on nähtävillä.
 
-Järjestelmän alatunnisteessa on myös linkki **Tietosuojaselosteeseen**, josta löytyy tietoa järjestelmän keräämästä datasta ja miten sitä käytetään.
+Järjestelmän alatunnisteessa on myös linkki **tietosuojaselosteeseen**, josta löytyy tietoa järjestelmän keräämästä datasta ja miten sitä käytetään.
