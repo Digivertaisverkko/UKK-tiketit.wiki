@@ -1,6 +1,6 @@
 Kun opettaja haluaa lisätä uuden usein kysytyn kysymyksen (UKK), niin se onnistuu klikkaamalla **Uusi UKK**-painiketta aloitusnäkymässä. Tämä toiminto on käytettävissä **ainoastaan** opettajilla. Painikkeen klikkaaminen avaa käyttäjälle uuden sivun, mihin syötetään usein kysytyn kysymyksen tiedot. 
 
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/b22d89af-5c87-4d0e-b0be-a77165c0bd1d)
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/20b116e0-bfa4-4fd0-b873-d0cc5633851b)
 
 Uuden UKK:n luomiseen tarvitsee täyttää _vähintään_ kolme eri tekstikenttää: 
 1. Otsikko 
@@ -17,6 +17,6 @@ Uusi UKK lähetetään klikkaamalla **Julkaise**-painiketta, kunhan käyttäjä 
 
 ***
 
-Vaihtoehtoinen tapa tehdä uusi UKK on käyttää pohjana opiskelijan aiemmin kysymää kysymystä. Tämä tapahtuu avaamalla haluttu opiskelijan kysymä kysymys ja klikkaamalla **Kopioi UKK:ksi**-painiketta. Tästä lisää sivulla . Tämän jälkeen käyttäjä ohjataan uuden UKK:n luomisnäkymään, jossa on täytettynä valmiiksi UKK:n kentät alkuperäisillä kysymyksen tiedoilla, pois lukien nimitiedot. Lisäksi näkymän alaosaan tulee esille alkuperäinen kysymys kommentteineen. Alkuperäisen kysymyksen kysyjän nimitietoja **ei liitetä mitenkään** uuteen UKK:hon, joka on kaikille näkyvissä. Tämä toimenpide **ei poista alkuperäistä kysymystä** järjestelmästä.
+Vaihtoehtoinen tapa tehdä uusi UKK on käyttää pohjana opiskelijan aiemmin kysymää kysymystä. Tämä tapahtuu avaamalla haluttu [opiskelijan kysymä kysymys](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4) ja klikkaamalla **Kopioi UKK:ksi**-painiketta. Tämän jälkeen käyttäjä ohjataan uuden UKK:n luomisnäkymään, jossa on täytettynä valmiiksi UKK:n kentät alkuperäisillä kysymyksen tiedoilla, pois lukien nimitiedot. Lisäksi näkymän alaosaan tulee esille alkuperäinen kysymys kommentteineen. Alkuperäisen kysymyksen kysyjän nimitietoja **ei liitetä mitenkään** uuteen UKK:hon, joka on kaikille näkyvissä. Tämä toimenpide **ei poista alkuperäistä kysymystä** järjestelmästä.
 
 **HOX!** Opettajan on syytä käydä läpi opiskelijan kysymys ja muu oheismateriaali, ja anonymisoida kysymys sekä vastaus tarpeen vaatiessa! Järjestelmä ei tee tätä automaattisesti!
