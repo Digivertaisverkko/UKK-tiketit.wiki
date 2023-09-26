@@ -8,6 +8,8 @@ Tämän jälkeen aukeaa näkymä, jossa näkyy __vähintään__ seuraavat tiedot
 
 Lisäksi opettaja on voinut lisätä kysymyslomakkeelle lisäkenttiä, joiden tiedot näkyvät otsikon ja viestin välissä.
 
+Viesti-kentän alapuolella on lista liitetiedostoista, jotka on lisätty kysymykseen.
+
 Kysymyksen kysyjälle on näkyvillä painikkeet **Muokkaa** ja **Poista**. Muokkaaminen avaa näkymän, jossa kysymyksen sisältöä voi muokata vapaasti. Poista-painikkeella oman luodun kysymyksen voi poistaa. Yksittäistä kommenttia voi muokata painamalla oman kommentin oikeassa yläkulmassa olevaa kynä-ikonia, ja sen näkymän kautta voi luodun kommentin poistaa painamalla roskapönttö-ikonia.
 
 Kysymyksen tietojen alapuolella on kysymykseen liittyvä viestiketju kysymyksen kysyneen opiskelijan ja kurssin opettajien välillä. Keskusteluosion oikeassa yläkulmassa on myös painike, jolla voi virkistää keskusteluosion hakemalla uusimmat kommentit järjestelmästä. Kommenteissa opettaja voi **kommentoida**, **pyytää lisätietoa** tai tarjota **ratkaisuehdotuksen** kysymykseen. Yllä olevassa kuvassa näkyy korostettuna opettajan antama ratkaisuehdotus opiskelijan kysymykseen.
