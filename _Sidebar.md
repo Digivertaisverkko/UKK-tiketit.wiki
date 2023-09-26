@@ -13,7 +13,7 @@
 1. [Järjestelmä yleisesti](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Home)
 2. [Upottaminen Moodleen ulkoisena työkaluna](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Upottaminen-Moodleen-ukoisena-ty%C3%B6kaluna)
 3. [Aloitusnäkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Aloitusn%C3%A4kym%C3%A4)
-4. [Yksittäisen kysymyksen näkymä (opettajat)](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4-(opettajat))
+4. [Yksittäisen kysymyksen näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4)
 5. [Yksittäisen UKK:n näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4)
 6. [Uusi kysymys näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uusi-kysymys-n%C3%A4kym%C3%A4)
 7. [Uuden usein kysytyn kysymyksen luominen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uuden-usein-kysytyn-kysymyksen-luominen)
