@@ -27,6 +27,6 @@ Lähdekoodin lisäämisen tilasta pääsee pois kolmella eri tavalla.
 2. Käyttäjä voi käyttää Control + ENTER pikanäppäintä poistuakseen lähdekoodin muokkaustilasta.
 3. Käyttäjä voi klikata rajatun lähdekoodialueen alapuolelta, jolloin sinne tulee näkyville kursori. Kursorin muoto riippuu selaimesta. Esimerkiksi Microsoft Edge -selaimella esiin tulee tavallinen kursori sekä alaviiva alla olevan kuvan mukaisella tavalla. Kursorin tullessa näkyviin voi käyttäjä alkaa kirjoittamaan tavalliseen tapaan tekstiä ja se tulee lähdekoodialueen alapuolelle.
 
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/b564f6fa-5f6d-4dd9-993d-49e1b438c6b1)
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/95626a3a-b0b0-4029-8ba2-60447703d4e2)
 
 Tällä hetkellä toiminnallisuudessa on sellainen rajoite, että jos käyttäjä on kirjoittanut useamman rivin koodia ja klikkaa uudelleen **koodi**-painiketta tarkoituksenaan poistua siitä tilasta, poistaa editori muotoilun kokonaan käytöstä katkoviivalla rajatulla alueella olevalta lähdekoodilta.
