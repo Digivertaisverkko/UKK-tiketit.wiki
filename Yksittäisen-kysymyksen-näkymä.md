@@ -17,3 +17,11 @@ Kysymyksen tietojen alapuolella on kysymykseen liittyvä viestiketju kysymyksen 
 Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen).
 
 Kysymykseen voi myös lisätä liitetiedostoja painamalla **Liitä tiedostoja** -nappia. Tästä lisää sivulla [Liitetiedostojen lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen).
+
+***
+
+**Opettajien näkymästä** löytyy **Kopioi UKK:ksi** painike, jonka avulla opettaja voi tehdä opiskelijan kysymyksestä uuden UKK:n. Painike avaa uuden UKK:n luontinäkymän, jossa kentät on esitetäytetty opiskelijan lähettämän kysymyksen tiedoilla sekä valmiiksi valittuna vastauksena viimeisin opettajan tarjoama ratkaisuehdotus. Näkymässä näkyy myös koko alkuperäinen kysymys kommentteineen, joten opettajan on helpompi palata takaisin alkuperäisen kysymyksen tietoihin vaihtamatta näkymää erikseen. Alkuperäisen kysymyksen kysyjän ja vastauksen antaneen opettajan nimeä ei julkaista uuden usein kysytyn kysymyksen yhteydessä.
+
+**Opettaja** voi arkistoida yksittäisen kysymyksen klikkaamalla näkymässä oikeassa yläreunassa olevaa **Ratkaistu**-painiketta. Tämän jälkeen kysymys siirtyy **Ratkaistu**-tilaan ja siirtyy opettajien aloitusnäkymässä **Ratkaistut kysymykset**-listaan.
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/8e880011-b782-4ffa-aef7-b6e27cc4c333)
