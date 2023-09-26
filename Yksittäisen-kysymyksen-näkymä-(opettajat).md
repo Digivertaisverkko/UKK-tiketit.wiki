@@ -1,4 +1,4 @@
-Yksittäisen kysymyksen saa auki, kun klikkaa hiirellä haluttua kohdetta "Kurssilla esitetyt kysymykset" -listalta aloitusnäkymässä.
+Yksittäisen kysymyksen saa auki, kun klikkaa hiirellä haluttua kohdetta "Kurssilla esitetyt kysymykset"-listalta aloitusnäkymässä.
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/9ef4d936-8d15-41a5-a6ad-ec4e9aaf62a0)
 
