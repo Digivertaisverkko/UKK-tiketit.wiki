@@ -1,7 +1,7 @@
 **Opiskelijoiden ohjeet**
 1. [Järjestelmä yleisesti](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Home)
 2. [Aloitusnäkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Aloitusn%C3%A4kym%C3%A4)
-3. [Yksittäisen kysymyksen näkymä (opiskelija)](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4-(opiskelija))
+3. [Yksittäisen kysymyksen näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4)
 4. [Yksittäisen UKK:n näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4)
 5. [Uusi kysymys näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uusi-kysymys-n%C3%A4kym%C3%A4)
 6. [Profiilisivu](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Profiilisivu)
