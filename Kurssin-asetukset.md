@@ -59,7 +59,7 @@ Kurssilla opettajan roolissa oleva käyttäjä voi kutsua kurssialueelle ulkopuo
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/aebed4a0-f959-48ee-9e61-fc506ffacf54)
 
-Kurssilla opettajan roolissa oleva käyttäjä voi lisätä ulkopuolisen käyttäjän kurssille syöttämällä kyseisen käyttäjän sähköpostiosoitteen tekstikenttään ja valitsemalla kentän alapuolelta ulkopuolisen käyttäjän rooliksi joko __opiskelija__ tai __opettaja__. Tämän jälkeen järjestelmä lähettää kyseiseen sähköpostiosoitteeseen erillisen kutsulinkin sisältävän sähköpostiviestin, jota kautta kyseinen ulkopuolinen käyttäjä voi rekisteröityä järjestelmään käyttäjäksi (jos kyseisellä käyttäjällä ei ole vielä tiliä) ja järjestelmä lisää käyttäjän kurssialueelle.
+Kurssilla opettajan roolissa oleva käyttäjä voi lisätä ulkopuolisen käyttäjän kurssille syöttämällä kyseisen käyttäjän sähköpostiosoitteen tekstikenttään ja valitsemalla kentän alapuolelta ulkopuolisen käyttäjän rooliksi joko __opiskelija__ tai __opettaja__. Tämän jälkeen järjestelmä lähettää kyseiseen sähköpostiosoitteeseen erillisen kutsulinkin sisältävän sähköpostiviestin, jota kautta kyseinen ulkopuolinen käyttäjä voi rekisteröityä järjestelmään käyttäjäksi (jos kyseisellä käyttäjällä ei ole vielä tiliä) ja järjestelmä lisää käyttäjän kurssialueelle. Rekisteröitymisnäkymästä lisää sivulla rekisteröitymisnäkymä ja ulkoisesta kirjautumisesta lisää sivulla ulkoinen kirjautuminen.
 
 Tämä toiminto on erityisen kätevä seuraavissa tilanteissa:
 * Kutsuttava käyttäjä ei pääse syystä tai toisesta tunnistautumaan järjestelmään opetusjärjestelmän kautta.
