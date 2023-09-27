@@ -18,7 +18,7 @@ Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän t
 
 Kysymykseen voi myös lisätä liitetiedostoja painamalla **Liitä tiedostoja** -nappia. Tästä lisää sivulla [Liitetiedostojen lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen).
 
-***
+## Opettajien näkymän lisätoiminnot
 
 Yksittäisen kysymyksen näkymä on **opettajille** hieman erilainen.
 
