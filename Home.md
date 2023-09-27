@@ -1,5 +1,3 @@
-# Järjestelmä yleisesti
-
 Tukki-tikettijärjestelmä on [Digivertaisverkko](https://www.oamk.fi/fi/tutkimus-ja-kehitys/tki-ja-hanketoiminta/hankkeet/digivertaisverkko)-hankkeen yhteydessä toteutettu tekninen työkalu, jonka tarkoituksena on tarjota opiskelijoille mahdollisimman matalan kynnyksen väylä kysyä kurssiin liittyviä kysymyksiä opettajilta. Jokainen lähetetty kysymys toimitetaan ainoastaan kaikille kurssin opettajille, jotka voivat sitten vastata kysymykseen joko yleisesti kommentoiden, pyytäen lisätietoa tai tarjoamalla ratkaisuehdotuksen. Digivertaisverkko on Euroopan sosiaalirahaston rahoittama hanke, joka on toteutettu Oulun Yliopiston ja Oulun Ammattikorkeakoulun yhteistyönä.
 
 Tämän lisäksi järjestelmän avulla opettajat voivat luoda usein kysyttyjä kysymyksiä vastauksineen kurssille, jotka ovat näkyvillä kaikille kurssin osallistujille. Tämä mahdollistaa sen, että opettajat voivat helposti tarjota vastauksia kurssilla eniten askarruttaviin kysymyksiin, ja opiskelijat löytävät ne mahdollisimman helposti.
@@ -17,7 +15,7 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 * Kysymyksen tila on toteutettu, eli tila seuraa kysymyksen reaaliaikaista tilaa.
 * Järjestelmään voi kirjautua käyttämällä järjestelmää Moodlen kautta ulkoisena työkaluna, jolloin käyttäjien ei tarvitse luoda ja muistaa omia henkilökohtaisia tunnuksiaan, vaan tunnistautumiseen käytetään Moodlesta saatuja tietoja. Tämän lisäksi järjestelmä ohjaa käyttäjän oikealle kurssialueelle automaattisesti.
 
-# Käyttöliittymä yleisesti
+## Käyttöliittymä yleisesti
 
 Järjestelmän [Aloitusnäkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Aloitusn%C3%A4kym%C3%A4), kun järjestelmän avaa Moodlen kautta:
 
@@ -36,7 +34,7 @@ Oikeassa laidassa on valikkoikoni ja käyttäjän senhetkinen rooli järjestelm�
 
 Järjestelmän alatunnisteessa on myös linkki **tietosuojaselosteeseen**, josta löytyy tietoa järjestelmän keräämästä datasta ja miten sitä käytetään.
 
-# Ensimmäinen kirjautuminen
+## Ensimmäinen kirjautuminen
 
 Kun järjestelmän avaa oppimisjärjestelmän (esimerkiksi Moodlen) LTI-rajapinnan kautta, niin käyttäjälle esitetään uuden tilin luomisnäkymä:
 
