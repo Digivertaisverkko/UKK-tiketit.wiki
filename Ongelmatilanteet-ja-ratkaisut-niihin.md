@@ -24,6 +24,9 @@ Sähköposti-ilmoituksessa oleva suora linkki kysymykseen toimii ainoastaan sill
 
 **Ratkaisu:** Jos käytät järjestelmää opetusjärjestelmän (esimerkiksi Moodlen) kautta, niin avaa järjestelmä sieltä, ja avaa kyseinen kysymys sitä kautta. Jos käytät ulkoisia tunnuksia, niin kirjaudu ensin niillä sisään ja avaa kysymys linkillä vasta sen jälkeen.
 
+## Sähköposti-ilmoituksia tulee aivan liikaa!
+Voit muuttaa sähköposti-ilmoitusten asetuksia [profiilisivulla](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Profiilisivu).
+
 ## Ulkoinen käyttäjätunnus: Haluan muuttaa muille näkyvän nimeni tai sähköpostiosoitteeni.
 Järjestelmä ei tällä hetkellä tue ulkoisten käyttäjien muille näkyvän nimen tai sähköpostiosoitteen muuttamista. Jos tälle on kuitenkin tarvetta, niin ole yhteydessä kutsun lähettäneeseen henkilöön tai kurssin opettajaan. Opettajat taas voivat olla yhteydessä järjestelmän ylläpitäjään, joka voi suorittaa salasanan nollaamisen.
 
