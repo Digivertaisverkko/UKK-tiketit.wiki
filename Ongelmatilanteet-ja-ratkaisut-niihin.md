@@ -11,6 +11,9 @@ Tuettuina ja testattuja selaimina tällä hetkellä on:
 * Firefox
 * Microsoft Edge
 
+## Editorin kanssa on ongelmia!
+Katso sivulta [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen) ohjeita editorin käyttöön.
+
 ## Ulkoinen käyttäjätunnus: Haluan muuttaa muille näkyvän nimeni tai sähköpostiosoitteeni.
 Järjestelmä ei tällä hetkellä tue ulkoisten käyttäjien muille näkyvän nimen tai sähköpostiosoitteen muuttamista. Jos tälle on kuitenkin tarvetta, niin ole yhteydessä kutsun lähettäneeseen henkilöön tai kurssin opettajaan. Opettajat taas voivat olla yhteydessä järjestelmän ylläpitäjään, joka voi suorittaa salasanan nollaamisen.
 
