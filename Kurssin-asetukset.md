@@ -20,15 +20,18 @@ Opettajat voivat lisätä uusia kenttiä klikkaamalla **Lisää kenttä**-painik
 
 Yksittäisen lisäkentän asetusnäkymään pääsee joko muokkaamalla olemassa olevaa lisäkenttää tai kun haluaa luoda uuden lisäkentän.
 
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/3b7311c7-b88a-4792-bfde-f7944516d7ac)
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/98ad7977-5435-4581-853f-b10fa89d8ff8)
 
 Yksittäisen lisäkentän asetusnäkymässä opettajat voivat lisätä lisäkentille seuraavat asiat:
-* Lisäkentän nimi
-* Monivalinta -checkbox, eli tarjoaako lisäkenttä valmiiksi erilaisia vastausvaihtoehtoja käytettäväksi. Näistä huolimatta käyttäjä **VOI AINA** syöttää oman vastauksen käsin
-* Info-teksti, joka näytetään kysymyksen luomisnäkymässä lisäkentän vieressä tooltippinä _kysymysmerkki_ -ikonin yhteydessä.
-* Pakollinen -checkbox, eli täytyykö kysymyksen luojan täyttää kenttä, jotta tämä voi lähettää kysymyksen
+* Lisäkentän nimi.
+* Monivalinta-checkbox, eli tarjoaako lisäkenttä valmiiksi erilaisia vastausvaihtoehtoja käytettäväksi. Näistä huolimatta kysyjä **VOI AINA** syöttää oman vastauksen käsin.
+* Info-teksti, joka näytetään kysymyksen luomisnäkymässä lisäkentän vieressä vihjeenä _kysymysmerkki_-ikonin yhteydessä.
+* Pakollinen-checkbox, eli täytyykö kysyjän täyttää kenttä, jotta kysymyksen voi lähettää.
+* Esitäytettävä-checkbox, eli asettaako järjestelmä automaattisesti edellisen vastauksen lisäkentän vastauskenttään. Tästä huolimatta kysyjä **VOI AINA** muuttaa vastaustaan.
 
-Näiden alapuolelta löytyy ”**Peru**” painike, jolla tehdyt muutokset unohdetaan ja käyttäjä palaa takaisin kurssin asetusnäkymään, sekä ”**Lähetä**” painike, jota painaessa lisäkentän asetukset tallennetaan.
+Näiden alapuolelta löytyy **Peru**-painike, jolla tehdyt muutokset unohdetaan ja käyttäjä palaa takaisin kurssin asetusnäkymään. Sekä **Lähetä**-painike, jota klikatessa lisäkentän asetukset tallennetaan.
+
+Luodun lisäkentän voi poistaa klikkaamalla näkymän oikeassa yläreunassa olevaa **Poista**-painiketta.
 
 ## UKK:iden siirtäminen kurssilta toiselle
 
