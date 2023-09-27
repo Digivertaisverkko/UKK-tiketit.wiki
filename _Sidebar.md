@@ -8,6 +8,7 @@
 * [Kirjautuminen ulkoisilla tunnuksilla](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Ulkoinen-k%C3%A4ytt%C3%A4j%C3%A4)
 * [Kysymyksen tila](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kysymyksen-tila)
 * [Liitetiedoston lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen)
+* [Ongelmatilanteet ja ratkaisut niihin](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Ongelmatilanteet-ja-ratkaisut-niihin)
 * [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen)
 
 **Opettajien ohjeet**
@@ -23,4 +24,5 @@
 * [Kirjautuminen ulkoisilla tunnuksilla](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Ulkoinen-k%C3%A4ytt%C3%A4j%C3%A4)
 * [Kysymyksen tila](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kysymyksen-tila)
 * [Liitetiedoston lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen)
+* [Ongelmatilanteet ja ratkaisut niihin](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Ongelmatilanteet-ja-ratkaisut-niihin)
 * [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen)
