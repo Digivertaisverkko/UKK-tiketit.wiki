@@ -1,5 +1,3 @@
-# Viestin kirjoittaminen
-
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/dd18b7f3-8edc-4b5d-ab0f-8f95fe91f31d)
 
 Järjestelmässä on toteutettuna monipuoliset ominaisuudet omaava tekstinsyöttö. Tekstinsyöttökenttään voi kirjoittaa puhdasta perustekstiä tai kopioida tekstiä toisesta lähteestä sisältäen lähdetekstin muotoilut. Tekstinsyöttökenttä mahdollistaa myös seuraavat mahdollisuudet tekstin muotoilemiseen työkalupalkin kautta (vasemmalta oikealle):
@@ -16,7 +14,7 @@ Järjestelmässä on toteutettuna monipuoliset ominaisuudet omaava tekstinsyött
 
 Lisäksi käyttäjä voi liittää leikepöydältä pienen kuvan tekstinsyöttökenttään. Jos kuva (tai useampi kuva samassa viestissä) on liian iso, niin tekstinsyöttökentän alapuolelle tulee virheviesti ja viestiä ei voi lähettää ennen kuin käyttäjä on poistanut liian ison kuvan viestistä.
 
-# Lähdekoodin lisääminen
+## Lähdekoodin lisääminen
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/39ea3aba-ca8f-4b8a-b601-90e67068cec7)
 
