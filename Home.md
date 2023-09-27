@@ -35,3 +35,15 @@ Oikeassa laidassa on valikkoikoni ja käyttäjän senhetkinen rooli järjestelm�
 **Uuden välilehden** näkymä on lähes identtinen **upotuksessa** olevan näkymän kanssa. Uuden välilehden näkymässä kurssin nimi on aina esillä jokaisessa näkymässä sekä oikean yläkulman valikkoikoni korvautuu profiili-ikonilla ja roolin lisäksi käyttäjän nimikin on nähtävillä.
 
 Järjestelmän alatunnisteessa on myös linkki **tietosuojaselosteeseen**, josta löytyy tietoa järjestelmän keräämästä datasta ja miten sitä käytetään.
+
+# Ensimmäinen kirjautuminen
+
+Kun järjestelmän avaa oppimisjärjestelmän (esimerkiksi Moodlen) LTI-rajapinnan kautta, niin käyttäjälle esitetään uuden tilin luomisnäkymä:
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/e59f49e2-d470-4196-b16b-2125294b82cf)
+
+Näkymässä kerrotaan lyhyesti käyttäjälle, että mitä dataa käyttäjästä tallennetaan järjestelmään ja pyydetään tutustumaan tietosuojaehtoihin. Käyttäjä voi tässä vaiheessa päättää, että luoko itselleen tilin järjestelmään vai haluaako käyttää järjestelmää ilman järjestelmän sisäistä tiliä.
+
+Järjestelmä vaatii käyttäjätilin luomisen, jotta kaikki järjestelmän toiminnot olisivat käytettävissä. Tiedot käyttäjätilin luomista varten tulee oppimisjärjestelmästä (esimerkiksi Moodlesta) LTI-rajapinnan kautta. Käyttäjälle luodaan tili, kun **Luo tili**-painiketta klikataan. Tämän jälkeen järjestelmään pääsee käsiksi ainoastaan oppimisjärjestelmän kurssialueen kautta ilman erillisiä tunnuksia.
+
+Jos käyttäjä ei kuitenkaan halua luoda tiliä järjestelmään, niin käyttäjä voi klikata **Jatka kirjautumatta**-painiketta. Tällöin järjestelmässä näkee ainoastaan usein kysytyt kysymykset eikä järjestelmän kautta voi kysyä opettajilta kysymyksiä. Lisäksi painikkeen klikkaaminen aiheuttaa sen, ettei kyseiselle käyttäjälle näytetä enää tilin luomisnäkymää. Jos käyttäjä tässä tilanteessa kuitenkin haluaa luoda käyttäjätunnuksen, niin aloitusnäkymässä on usein kysyttyjen kysymysten listan yläpuolella painike **Luo tili**, jota klikkaamalla käyttäjälle näytetään yllä oleva näkymä uudelleen ja tilin luominen onnistuu sitä kautta tavallisesti.
