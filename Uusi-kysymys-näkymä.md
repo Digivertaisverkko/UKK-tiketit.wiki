@@ -6,7 +6,7 @@ Uuden kysymyksen luomiseen tarvitsee täyttää _vähintään_ kaksi eri tekstik
 1. Otsikko 
 2. Viesti
 
-Näiden lisäksi opettaja on voinut lisätä kysymyslomakkeelle lisäkenttiä. Lisäkenttiä voi olla useampia ja jotkin niistä voivat olla pakollisia (merkitty *-merkillä). Lisäkentällä voi olla myös ohjeteksti lisäkentän ohessa, johon opettaja on mahdollisesti kirjoittanut ohjeistuksen kenttään vastaamiseksi. Ohjetekstin saa esille viemällä kursorin lisäkentän oikealla puolella olevan kysymysmerkki-ikonin päälle. Lisäkentälle on myös voitu asettaa valmiiksi eri vastausvaihtoehtoja, mutta näistä huolimatta kysymyslomakkeelle voi antaa vapaasti minkä tahansa vastauksen.
+Näiden lisäksi opettaja on voinut lisätä kysymyslomakkeelle lisäkenttiä. Lisäkenttiä voi olla useampia ja jotkin niistä voivat olla pakollisia (merkitty *-merkillä). Lisäkentällä voi olla myös ohjeteksti lisäkentän ohessa, johon opettaja on mahdollisesti kirjoittanut ohjeistuksen kenttään vastaamiseksi. Ohjetekstin saa esille viemällä kursorin lisäkentän oikealla puolella olevan kysymysmerkki-ikonin päälle. Lisäkentälle on myös voitu asettaa valmiiksi eri vastausvaihtoehtoja, mutta näistä huolimatta kysymyslomakkeelle voi antaa vapaasti minkä tahansa vastauksen. Lisäkentälle on voitu asettaa esitäyttö päälle, jolloin järjestelmä asettaa lisäkentälle valmiiksi käyttäjän edellisen kerran asettamansa arvon.
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/ffae04f7-bcab-439a-a78f-a22d96a748af)
 
