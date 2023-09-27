@@ -15,7 +15,7 @@ Kysymykseen voi myös lisätä liitetiedostoja klikkaamalla **Liitä tiedostoja*
 
 Uusi UKK lähetetään klikkaamalla **Julkaise**-painiketta, kunhan käyttäjä on laittanut sisältöä vaadittuihin tekstikenttiin. Kun uusi UKK on lähetetty, niin käyttäjä ohjataan takaisin aloitusnäkymään.
 
-***
+## Usein kysytyn kysymyksen luominen olemassa olevasta kysymyksestä
 
 Vaihtoehtoinen tapa tehdä uusi UKK on käyttää pohjana opiskelijan aiemmin kysymää kysymystä. Tämä tapahtuu avaamalla haluttu [opiskelijan kysymä kysymys](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-kysymyksen-n%C3%A4kym%C3%A4) ja klikkaamalla **Kopioi UKK:ksi**-painiketta. Tämän jälkeen käyttäjä ohjataan uuden UKK:n luomisnäkymään, jossa on täytettynä valmiiksi UKK:n kentät alkuperäisillä kysymyksen tiedoilla, pois lukien nimitiedot. Lisäksi näkymän alaosaan tulee esille alkuperäinen kysymys kommentteineen. Alkuperäisen kysymyksen kysyjän nimitietoja **ei liitetä mitenkään** uuteen UKK:hon, joka on kaikille näkyvissä. Tämä toimenpide **ei poista alkuperäistä kysymystä** järjestelmästä.
 
