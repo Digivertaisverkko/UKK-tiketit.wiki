@@ -5,7 +5,7 @@
 4. [Yksittäisen UKK:n näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4)
 5. [Uusi kysymys näkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uusi-kysymys-n%C3%A4kym%C3%A4)
 6. [Profiilisivu](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Profiilisivu)
-* [Kirjautuminen ulkoisilla tunnuksilla](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Ulkoinen-k%C3%A4ytt%C3%A4j%C3%A4)
+* [Kirjautuminen ulkoisilla tunnuksilla](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kirjautuminen-ulkoisilla-tunnuksilla)
 * [Kysymyksen tila](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kysymyksen-tila)
 * [Liitetiedoston lisääminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Liitetiedostojen-lis%C3%A4%C3%A4minen)
 * [Ongelmatilanteet ja ratkaisut niihin](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Ongelmatilanteet-ja-ratkaisut-niihin)
