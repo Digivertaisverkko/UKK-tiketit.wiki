@@ -21,7 +21,7 @@ Kurssilla esitettyjen kysymysten listan yläpuolella, hakukentän vasemmalla puo
 
 Yksittäisen kysymyksen sekä UKK:n saa auki, kun halutun kysymyksen otsikkoa klikkaa listassa.
 
-***
+## Opettajien näkymän lisätoiminnot
 
 **Opettajien** aloitusnäkymä on hieman erilainen verrattuna opiskelijoiden aloitusnäkymään.
 
