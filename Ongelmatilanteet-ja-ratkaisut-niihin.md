@@ -6,7 +6,7 @@ Järjestelmä käyttää kolmannen osapuolen evästeitä kirjautumiseen ja kirja
 * Selaimet yksityisen selaamisen tilassa
 * Jotkin mobiiliselaimet
 
-Tuettuina ja testattuja selaimina tällä hetkellä on:
+**Ratkaisu:** Käytä tuettua ja meidän testaamaa verkkoselainta, joita tällä hetkellä on:
 * Chrome
 * Firefox
 * Microsoft Edge
