@@ -33,10 +33,14 @@ Näiden alapuolelta löytyy **Peru**-painike, jolla tehdyt muutokset unohdetaan 
 
 Luodun lisäkentän voi poistaa klikkaamalla näkymän oikeassa yläreunassa olevaa **Poista**-painiketta.
 
-## UKK:iden siirtäminen kurssilta toiselle
+## Kurssin siirtäminen
 
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/a61fe1d3-bb4b-43c8-ae3b-fd893ebcefd6)
+Kurssin siirtäminen osiosta löytyvät työkalut kurssille lisättyjen UKK:iden ja asetusten lataaminen tiedostona järjestelmästä tietokoneelle ja tietokoneelta järjestelmään. Tämä mahdollistaa UKK:iden ja kurssin asetusten varmuuskopioimisen sekä siirtämisen kurssilta toiselle.
 
-Kurssille lisätyt UKK:t voi siirtää kurssille toiselle lataamalla UKK:t omalle tietokoneelle JSON-muodossa painamalla "**Lataa tiedostona**" -painiketta, ja lisäämällä kyseisen tiedoston toiselle kurssille sen kurssin asetuksista painamalla "**Lisää tiedostosta**" -painiketta.
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/a405ec70-14a3-45bb-ac2d-2c17361106f4)
 
-Toiminnolla ladataan KAIKKI kurssin UKK:t ja lisätään ne uudelle kurssialueelle. Jos haluat muokata tai poistaa UKK:ita, niin voit tehdä sen muokkaamalla tai poistamalla UKK:n [yksittäisen UKK:n näkymästä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4).
+Kurssille lisätyt UKK:t ja kurssin asetukset voi ladata omalle tietokoneelle JSON-muodossa klikkaamalla **Lataa tiedostona**-painiketta. Molemmille tiedostoille on näkymässä omat painikkeet. Tietokoneelle ladatun JSON-tiedoston taas voi lisätä kurssille klikkaamalla **Lisää tiedostosta**-painiketta ja valitsemalla omalta tietokoneelta lisättävän JSON-tiedoston. 
+
+**HUOM!** Tiedoston **TÄYTYY** sisältää oikeaa dataa, jotta tämä toiminto toimii. Eli varmista, että lataat järjestelmää oikeaa tiedostoa!
+
+UKK:n lataamistoiminto lataa **KAIKKI** kurssin UKK:t sisältäen niihin liittyvät lisäkentät arvoineen, mutta **EI** sisällä liitetiedostoja. UKK:iden lisäämistoiminto lisää UKK:t sellaisenaan kurssialueelle ja näyttää niihin liitetyn otsikon, kysymyksen ja vastauksen sekä mahdolliset lisäkentät arvoineen. **HUOM!** UKK:iden mukana tulleita lisäkenttiä ei kuitenkaan lisätä järjestelmään siten, että ne olisivat käytettävissä lisäkenttäasetuksissa tai yksittäisen kysymyksen näkymässä. Jos haluat lisäämisen jälkeen muokata tai poistaa UKK:ita, niin voit tehdä sen [yksittäisen UKK:n näkymässä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4) samalla tavalla, kuin muidenkin UKK:iden kanssa.
