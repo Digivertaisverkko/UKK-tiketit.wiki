@@ -13,5 +13,6 @@
 
 **Lisäohjeet opettajille**
 1. [Upottaminen Moodleen ulkoisena työkaluna](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Upottaminen-Moodleen-ukoisena-ty%C3%B6kaluna)
-2. [Uuden usein kysytyn kysymyksen luominen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uuden-usein-kysytyn-kysymyksen-luominen)
-3. [Kurssin asetukset](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kurssin-asetukset)
+2. [Järjestelmän käyttäminen kurssin yhteydessä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/J%C3%A4rjestelm%C3%A4n-k%C3%A4ytt%C3%A4minen-kurssin-yhteydess%C3%A4)
+3. [Uuden usein kysytyn kysymyksen luominen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Uuden-usein-kysytyn-kysymyksen-luominen)
+4. [Kurssin asetukset](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kurssin-asetukset)
