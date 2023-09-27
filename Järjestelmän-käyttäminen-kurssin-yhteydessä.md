@@ -1,0 +1,1 @@
+Tämä sivu sisältää pedagogisen toimintamallin, miten järjestelmää voisi käyttää kurssilla osana opetusta. Tämä sivu sisältää myös muitakin hyviä käytänteitä järjestelmän käyttöön liittyen.
