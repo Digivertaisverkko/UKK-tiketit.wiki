@@ -43,4 +43,12 @@ Kurssille lisätyt UKK:t ja kurssin asetukset voi ladata omalle tietokoneelle JS
 
 **HUOM!** Tiedoston **TÄYTYY** sisältää oikeaa dataa, jotta tämä toiminto toimii. Eli varmista, että lataat järjestelmää oikeaa tiedostoa!
 
-UKK:n lataamistoiminto lataa **KAIKKI** kurssin UKK:t sisältäen niihin liittyvät lisäkentät arvoineen, mutta **EI** sisällä liitetiedostoja. UKK:iden lisäämistoiminto lisää UKK:t sellaisenaan kurssialueelle ja näyttää niihin liitetyn otsikon, kysymyksen ja vastauksen sekä mahdolliset lisäkentät arvoineen. **HUOM!** UKK:iden mukana tulleita lisäkenttiä ei kuitenkaan lisätä järjestelmään siten, että ne olisivat käytettävissä lisäkenttäasetuksissa tai yksittäisen kysymyksen näkymässä. Jos haluat lisäämisen jälkeen muokata tai poistaa UKK:ita, niin voit tehdä sen [yksittäisen UKK:n näkymässä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4) samalla tavalla, kuin muidenkin UKK:iden kanssa.
+### UKK:iden lataamis- ja lisäystoiminto
+
+UKK:iden lataamistoiminto lataa **KAIKKI** kurssin UKK:t sisältäen niihin liittyvät lisäkentät arvoineen, mutta **EI** sisällä liitetiedostoja. UKK:iden lisäämistoiminto lisää UKK:t sellaisenaan kurssialueelle ja näyttää niihin liitetyn otsikon, kysymyksen ja vastauksen sekä mahdolliset lisäkentät arvoineen. Jos haluat lisäämisen jälkeen muokata tai poistaa UKK:ita, niin voit tehdä sen [yksittäisen UKK:n näkymässä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Yksitt%C3%A4isen-UKK:n-n%C3%A4kym%C3%A4) samalla tavalla, kuin muidenkin UKK:iden kanssa.
+
+**HUOM!** UKK:iden mukana tulleita lisäkenttiä ei kuitenkaan lisätä järjestelmään siten, että ne olisivat käytettävissä lisäkenttäasetuksissa tai yksittäisen kysymyksen näkymässä.
+
+### Kurssiasetusten lataamistoiminto
+
+Kurssiasetusten lataamistoiminto lataa avoinna olevan kurssin **KAIKKI** lisäkentät asetuksineen sekä kysymyslomakkeelle lisätyn vapaamuotoisen ohjetekstin. Kurssiasetusten lisäämistoiminto lisää lisäkentät asetuksineen sekä kysymyslomakkeen kuvauksen sellaisenaan kurssille ja ne ovat sen jälkeen muokattavissa kurssin asetuksissa.
