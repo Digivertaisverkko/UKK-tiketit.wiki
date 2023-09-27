@@ -20,7 +20,9 @@ Viestikenttään mahtuu vain tietynkokoinen kuva. Jos kuva on tiedostokooltaan l
 Eli, koeta tehdä kuvasta pienempi tai lisää se liitetiedostoksi. Katso myös sivulta [viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen) ohjeita editorin käyttöön.
 
 ## Sähköposti-ilmoituksessa oleva linkki ei toimi.
-Sähköposti-ilmoituksessa oleva suora linkki kysymykseen toimii ainoastaan silloin, jos käyttäjä on kirjautuneena järjestelmään sisään. Useimmat selaimet jättävät kirjautumisen aktiiviseksi, jolloin sähköpostiviestissä oleva linkkikin toimii. Jos kirjautuminen on vanhentunut tai evästeet on poistettu, niin tällöin sähköposti-ilmoituksessa oleva linkkikään ei toimi. Jos käytät järjestelmää opetusjärjestelmän (esimerkiksi Moodlen) kautta, niin avaa järjestelmä sieltä, ja avaa kyseinen kysymys sitä kautta. Jos käytät ulkoisia tunnuksia, niin kirjaudu ensin niillä sisään ja avaa kysymys linkillä vasta sen jälkeen.
+Sähköposti-ilmoituksessa oleva suora linkki kysymykseen toimii ainoastaan silloin, jos käyttäjä on kirjautuneena järjestelmään sisään. Useimmat selaimet jättävät kirjautumisen aktiiviseksi, jolloin sähköpostiviestissä oleva linkkikin toimii. Jos kirjautuminen on vanhentunut tai evästeet on poistettu, niin tällöin sähköposti-ilmoituksessa oleva linkkikään ei toimi.
+
+**Ratkaisu:** Jos käytät järjestelmää opetusjärjestelmän (esimerkiksi Moodlen) kautta, niin avaa järjestelmä sieltä, ja avaa kyseinen kysymys sitä kautta. Jos käytät ulkoisia tunnuksia, niin kirjaudu ensin niillä sisään ja avaa kysymys linkillä vasta sen jälkeen.
 
 ## Ulkoinen käyttäjätunnus: Haluan muuttaa muille näkyvän nimeni tai sähköpostiosoitteeni.
 Järjestelmä ei tällä hetkellä tue ulkoisten käyttäjien muille näkyvän nimen tai sähköpostiosoitteen muuttamista. Jos tälle on kuitenkin tarvetta, niin ole yhteydessä kutsun lähettäneeseen henkilöön tai kurssin opettajaan. Opettajat taas voivat olla yhteydessä järjestelmän ylläpitäjään, joka voi suorittaa salasanan nollaamisen.
