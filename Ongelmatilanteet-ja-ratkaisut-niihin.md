@@ -12,7 +12,12 @@ Tuettuina ja testattuja selaimina tällä hetkellä on:
 * Microsoft Edge
 
 ## Editorin kanssa on ongelmia!
-Katso sivulta [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen) ohjeita editorin käyttöön.
+Katso sivulta [viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen) ohjeita editorin käyttöön.
+
+## Lisäsin kuvan viestin kirjoituskenttään, enkä voi lähettää kysymystä/kommenttia.
+Viestikenttään mahtuu vain tietynkokoinen kuva. Jos kuva on tiedostokooltaan liian suuri, niin järjestelmä ei lähetä viestiä. Tähän liittyen tulee virheviesti viestikentän alapuolelle. Kun kuva on sopivan kokoinen viestiin, niin tämä virheviesti katoaa ja viestin voi lähettää.
+
+Eli, koeta tehdä kuvasta pienempi tai lisää se liitetiedostoksi. Katso myös sivulta [viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen) ohjeita editorin käyttöön.
 
 ## Ulkoinen käyttäjätunnus: Haluan muuttaa muille näkyvän nimeni tai sähköpostiosoitteeni.
 Järjestelmä ei tällä hetkellä tue ulkoisten käyttäjien muille näkyvän nimen tai sähköpostiosoitteen muuttamista. Jos tälle on kuitenkin tarvetta, niin ole yhteydessä kutsun lähettäneeseen henkilöön tai kurssin opettajaan. Opettajat taas voivat olla yhteydessä järjestelmän ylläpitäjään, joka voi suorittaa salasanan nollaamisen.
