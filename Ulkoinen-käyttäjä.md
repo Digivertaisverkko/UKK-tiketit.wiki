@@ -1,1 +1,0 @@
-Järjestelmää voi käyttää opetusjärjestelmän ulkopuolelta tulevatkin käyttäjät.
