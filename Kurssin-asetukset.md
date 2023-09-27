@@ -52,3 +52,22 @@ UKK:iden lataamistoiminto lataa **KAIKKI** kurssin UKK:t sisältäen niihin liit
 ### Kurssiasetusten lataamistoiminto
 
 Kurssiasetusten lataamistoiminto lataa avoinna olevan kurssin **KAIKKI** lisäkentät asetuksineen sekä kysymyslomakkeelle lisätyn vapaamuotoisen ohjetekstin. Kurssiasetusten lisäämistoiminto lisää lisäkentät asetuksineen sekä kysymyslomakkeen kuvauksen sellaisenaan kurssille ja ne ovat sen jälkeen muokattavissa kurssin asetuksissa.
+
+## Ulkoisen käyttäjän kutsuminen kurssille
+
+Kurssilla opettajan roolissa oleva käyttäjä voi kutsua kurssialueelle ulkopuolisia käyttäjiä, eli sellaisia käyttäjiä, jotka eivät tule kurssialueelle opetusjärjestelmän (esimerkiksi Moodle) kautta. Teknisesti tällä tarkoitetaan käyttäjiä, jotka eivät tunnistaudu järjestelmään LTI-rajapinnan kautta.
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/aebed4a0-f959-48ee-9e61-fc506ffacf54)
+
+Kurssilla opettajan roolissa oleva käyttäjä voi lisätä ulkopuolisen käyttäjän kurssille syöttämällä kyseisen käyttäjän sähköpostiosoitteen tekstikenttään ja valitsemalla kentän alapuolelta ulkopuolisen käyttäjän rooliksi joko __opiskelija__ tai __opettaja__. Tämän jälkeen järjestelmä lähettää kyseiseen sähköpostiosoitteeseen erillisen kutsulinkin sisältävän sähköpostiviestin, jota kautta kyseinen ulkopuolinen käyttäjä voi rekisteröityä järjestelmään käyttäjäksi (jos kyseisellä käyttäjällä ei ole vielä tiliä) ja järjestelmä lisää käyttäjän kurssialueelle.
+
+Tämä toiminto on erityisen kätevä seuraavissa tilanteissa:
+* Kutsuttava käyttäjä ei pääse syystä tai toisesta tunnistautumaan järjestelmään opetusjärjestelmän kautta.
+* Käyttäjälle voidaan luoda erillinen ulkoinen tunnus, jotta järjestelmään ei tarvitsisi mennä opetusjärjestelmän kautta.
+* Kurssille halutaan lisätä opetusjärjestelmän ulkopuolinen käyttäjä, esimerkiksi yrityksen edustaja työharjoittelukurssin yhteydessä.
+
+Tässä toiminnossa on kuitenkin rajoitteita, jotka kannattaa ottaa huomioon:
+* Järjestelmä ei tällä hetkellä tue rekisteröityneen käyttäjän salasanan nollausta ja käyttäjänimen tai sähköpostiosoitteen muuttamista.
+* Järjestelmässä ei tällä hetkellä ole mitään näkymää, josta opettaja näkee kurssille lisätyt ulkoiset käyttäjät, eikä opettaja voi poistaa näitä käyttäjiä kurssilta.
+
+Jos toimintoa käyttäessä tulee ongelmia yllä mainittujen rajoitteiden kanssa, niin ole yhteydessä järjestelmän ylläpitäjiin!
