@@ -9,3 +9,10 @@ Jos näiden rajoitteiden kanssa tulee ongelmia, niin ole yhteydessä sinut kurss
 
 ## Rekisteröitymisnäkymä
 
+Rekisteröitymisnäkymään pääsee ainoastaan sähköpostin välityksellä tulleen kutsulinkin avulla.
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/9d6417f8-6116-428e-8487-31dd04b252f5)
+
+## Kurssille lisäämisen hyväksyminen
+
+## Kirjautumisnäkymä
