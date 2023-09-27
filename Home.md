@@ -34,6 +34,10 @@ Oikeassa laidassa on valikkoikoni ja käyttäjän senhetkinen rooli järjestelm�
 
 Järjestelmän alatunnisteessa on myös linkki **tietosuojaselosteeseen**, josta löytyy tietoa järjestelmän keräämästä datasta ja miten sitä käytetään.
 
+Järjestelmässä on destruktiivisia operaatioita, esimerkiksi kysymyksen poistamista, varten sellainen toiminto, että käyttäjän on klikattava kaksi kertaa painiketta suorittaakseen operaation. Ensimmäinen painallus muuttaa painikkeen tekstiä ja väriä, muttei suorita itse operaatiota. Toinen painallus suorittaa operaation.
+
+Myös näkymästä poistuminen vaatii varmistuspainalluksen, jos näkymässä on tallentamatonta tietoa. Esimerkiksi jos käyttäjä on aloittanut kysymyksen kirjoittamisen ja klikkaa **Alkuun**-painiketta, niin järjestelmä varmistaa käyttäjältä, että onko tämä varmasti poistumassa näkymästä.
+
 ## Ensimmäinen kirjautuminen
 
 Kun järjestelmän avaa oppimisjärjestelmän (esimerkiksi Moodlen) LTI-rajapinnan kautta, niin käyttäjälle esitetään uuden tilin luomisnäkymä:
