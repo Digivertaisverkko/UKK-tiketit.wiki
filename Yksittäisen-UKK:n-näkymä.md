@@ -11,7 +11,7 @@ Lisäksi opettaja on voinut täyttää UKK:lle lisäkentät, joiden tiedot näky
 
 Näkymässä on **Kopioi linkki**-painike oikeassa yläkulmassa, jonka avulla avatun yksittäisen UKK:n linkki voidaan kopioida leikepöydälle, jos siihen halutaan linkata jostain muualta.
 
-***
+## Opettajien näkymän lisätoiminnot
 
 **Opettajille** on myös näkyvillä **Muokkaa**-painike, joka avaa uuden UKK:n luontinäkymän, jossa on kentät valmiiksi täytettynä muokattavan UKK:n tiedoilla. Näkymästä löytyy myös **Poista**-painike, jonka avulla avattu yksittäinen UKK voidaan poistaa.
 
