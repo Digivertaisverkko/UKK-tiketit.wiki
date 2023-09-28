@@ -6,7 +6,7 @@ Kysymyksen senhetkinen tila näkyy aloitusnäkymän listassa, sekä ratkaisuehdo
 5. Ehdotus
 6. Ratkaistu
 
-Kysymyksen tila on aina aluksi **lähetetty**, kun opiskelija on lähettänyt kysymyksen järjestelmään. Kysymyksen tila muuttuu automaattisesti **luettu **-tilaan, kun joku kurssin opettajista on avannut kysymyksen ensimmäisen kerran. Tämän jälkeen kysymyksen tila muuttuu kommentoinnin perusteella.
+Kysymyksen tila on aina aluksi **lähetetty**, kun opiskelija on lähettänyt kysymyksen järjestelmään. Kysymyksen tila muuttuu automaattisesti **luettu**-tilaan, kun joku kurssin opettajista on avannut kysymyksen ensimmäisen kerran. Tämän jälkeen kysymyksen tila muuttuu kommentoinnin perusteella.
 
 Kun opettaja vastaa kysymykseen, niin hän voi samalla määritellä kommentin tyypin: **kommentti**, **lisätietoa tarvitaan** tai **ratkaisuehdotus**. Kommentin tyypin määrittely muuttaa samalla myös kommentin tilaa. Kommentti tyyppi muuttaa kysymyksen tilaksi **Kommentoitu**. Lisätietoa tarvitaan muuttaa tilaksi **Lisätietoa pyydetty**. Ratkaisuehdotus muuttaa tilaksi **Ehdotus**. Näiden lisäksi opettaja voi merkitä kysymyksen ratkaistuksi, jolloin kysymyksen tilaksi muuttuu **Ratkaistu**.
 
