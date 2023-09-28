@@ -28,7 +28,8 @@ Oikeassa laidassa on valikkoikoni ja käyttäjän senhetkinen rooli järjestelm�
 - Kielen vaihtaminen englannin- ja suomen kielen välillä.
 - [Profiilisivu](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Profiilisivu)
 - [Kurssin asetukset](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Kurssin-asetukset). **Ainoastaan opettajien näkymässä.**
-- Painike uloskirjautumista varten. **Ainoastaan uuden välilehden näkymässä.**
+- Painike ulos-/sisäänkirjautumista varten. **Ainoastaan uuden välilehden näkymässä.** Sisäänkirjautuminen toimii, jos käyttäjällä
+on ulkoiset tunnukset käytössään.
 
 **Uuden välilehden** näkymä on lähes identtinen **upotuksessa** olevan näkymän kanssa. Uuden välilehden näkymässä kurssin nimi on aina esillä jokaisessa näkymässä sekä oikean yläkulman valikkoikoni korvautuu profiili-ikonilla ja roolin lisäksi käyttäjän nimikin on nähtävillä.
 
