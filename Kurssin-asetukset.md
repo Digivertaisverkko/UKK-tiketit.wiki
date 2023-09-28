@@ -24,7 +24,7 @@ Yksittäisen lisäkentän asetusnäkymään pääsee joko muokkaamalla olemassa 
 
 Yksittäisen lisäkentän asetusnäkymässä opettajat voivat lisätä lisäkentille seuraavat asiat:
 * Lisäkentän nimi.
-* Monivalinta-checkbox, eli tarjoaako lisäkenttä valmiiksi erilaisia vastausvaihtoehtoja käytettäväksi. Näistä huolimatta kysyjä **VOI AINA** syöttää oman vastauksen käsin.
+* Monivalinta-checkbox, eli tarjoaako lisäkenttä valmiiksi erilaisia vastausvaihtoehtoja käytettäväksi alasvetovalikossa. Näistä huolimatta kysyjä **VOI AINA** syöttää oman vastauksen käsin.
 * Info-teksti, joka näytetään kysymyksen luomisnäkymässä lisäkentän vieressä vihjeenä _kysymysmerkki_-ikonin yhteydessä.
 * Pakollinen-checkbox, eli täytyykö kysyjän täyttää kenttä, jotta kysymyksen voi lähettää.
 * Esitäytettävä-checkbox, eli asettaako järjestelmä automaattisesti edellisen vastauksen lisäkentän vastauskenttään. Tästä huolimatta kysyjä **VOI AINA** muuttaa vastaustaan. Tämä toiminto voi olla hyödyllinen esimerkiksi silloin, kun käyttäjän GitHub repon linkki halutaan liittää kysymykseen mukaan ja se pysyy läpi kurssin samana.
