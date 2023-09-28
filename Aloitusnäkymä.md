@@ -17,7 +17,7 @@ Sarakkeen otsikkoa klikkaamalla käyttäjä voi päättää, että minkä perust
 
 Molempien listojen yläpuolella on hakukentät, joiden avulla käyttäjä pystyy suodattamaan kysymyksiä hakusanoilla. Hakusanana voi käyttää mitä tahansa avainsanaa tai esimerkiksi kysymyksen kysyjän nimeä. Suodatuksessa käytetään listassa näkyvillä olevien tietojen lisäksi kysymyksen sisältöä (viesti ja lisäkentät). Kysymyksiä voi suodattaa myös sanalla _liite_ tai englanninkieltä käytettäessä _attachment_ (sanaa voi lyhentää), jolloin näytetään liitteitä sisältävät kysymykset.
 
-Kysymykset päivitetään automaattisesti minuutin välein. Kurssilla esitettyjen kysymysten listan yläpuolella, hakukentän vasemmalla puolella, on painike, jolla kysymykset voi **virkistää** heti.
+Kysymykset päivitetään automaattisesti **minuutin välein**. Kurssilla esitettyjen kysymysten listan yläpuolella, hakukentän vasemmalla puolella, on painike, jolla kysymykset voi **virkistää** heti.
 
 Yksittäisen kysymyksen sekä UKK:n saa auki, kun halutun kysymyksen otsikkoa klikkaa listassa.
 
