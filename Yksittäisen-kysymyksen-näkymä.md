@@ -12,7 +12,7 @@ Viesti-kentän alapuolella on lista liitetiedostoista, jotka on lisätty kysymyk
 
 Kysymyksen kysyjälle on näkyvillä painikkeet **Muokkaa** ja **Poista**. Muokkaaminen avaa näkymän, jossa kysymyksen sisältöä voi muokata vapaasti. Poista-painikkeella oman luodun kysymyksen voi poistaa. Yksittäistä kommenttia voi muokata painamalla oman kommentin oikeassa yläkulmassa olevaa kynä-ikonia, ja sen näkymän kautta voi luodun kommentin poistaa painamalla roskapönttö-ikonia.
 
-Kysymyksen tietojen alapuolella on kysymykseen liittyvä viestiketju kysymyksen kysyneen opiskelijan ja kurssin opettajien välillä. Keskustelunäkymä päivitetään minuutin välein hakemalla uusimmat kommentit järjestelmästä. Keskusteluosion oikeassa yläkulmassa on myös painike, jolla virkistyksen voi tehdä heti. Kommenteissa opettaja voi **kommentoida**, **pyytää lisätietoa** tai tarjota **ratkaisuehdotuksen** kysymykseen. Yllä olevassa kuvassa näkyy korostettuna opettajan antama ratkaisuehdotus opiskelijan kysymykseen.
+Kysymyksen tietojen alapuolella on kysymykseen liittyvä viestiketju kysymyksen kysyneen opiskelijan ja kurssin opettajien välillä. Keskustelunäkymä päivitetään minuutin välein hakemalla uusimmat kommentit järjestelmästä. Keskusteluosion oikeassa yläkulmassa on myös painike, jolla tämän virkistyksen voi tehdä heti. Kommenteissa opettaja voi **kommentoida**, **pyytää lisätietoa** tai tarjota **ratkaisuehdotuksen** kysymykseen. Yllä olevassa kuvassa näkyy korostettuna opettajan antama ratkaisuehdotus opiskelijan kysymykseen.
 
 Kysymyksen viestiä voi muotoilla monipuolisesti käyttämällä tekstikentän työkalupalkin työkaluilla. Tästä lisää sivulla [Viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen).
 
