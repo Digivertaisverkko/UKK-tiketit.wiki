@@ -14,7 +14,7 @@ Jokaisella kurssilla on mahdollista muokata kysymyslomakkeen lisäkenttiä. Olet
 
 ![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/3c400342-62e0-4e0a-88a3-3bf5f586b133)
 
-Opettajat voivat lisätä uusia kenttiä klikkaamalla **Lisää kenttä**-painiketta. Opettajat voivat myös muokata olemassa olevaa lisäkenttää painamalla halutun lisäkentän otsikon rivin oikeasta reunasta __kynä__-ikonia. Lisäkenttien järjestystä voi myös muuttaa ottamalla kiinni halutun lisäkentän otsikon rivin oikeasta reunasta löytyvästä __raahaus__-ikonista ja siirtämällä lisäkentän haluttuun kohtaan listassa. Tehtyjen muutosten tallentaminen onnistuu klikkaamalla **Tallenna**-painiketta.
+Opettajat voivat lisätä uusia kenttiä klikkaamalla **Lisää kenttä**-painiketta. Opettajat voivat myös muokata olemassa olevaa lisäkenttää painamalla halutun lisäkentän otsikon rivin oikeasta reunasta __kynä__-ikonia. Lisäkenttien järjestystä voi myös muuttaa ottamalla kiinni halutun lisäkentän otsikon rivin oikeasta reunasta löytyvästä __raahaus__-ikonista ja siirtämällä lisäkentän haluttuun kohtaan listassa. 
 
 ### Yksittäisen lisäkentän asetusnäkymä
 
