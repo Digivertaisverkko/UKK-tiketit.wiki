@@ -29,7 +29,7 @@ Yksittäisen lisäkentän asetusnäkymässä opettajat voivat lisätä lisäkent
 * Pakollinen-checkbox, eli täytyykö kysyjän täyttää kenttä, jotta kysymyksen voi lähettää.
 * Esitäytettävä-checkbox, eli asettaako järjestelmä automaattisesti edellisen vastauksen lisäkentän vastauskenttään. Tästä huolimatta kysyjä **VOI AINA** muuttaa vastaustaan. Tämä toiminto voi olla hyödyllinen esimerkiksi silloin, kun käyttäjän GitHub repon linkki halutaan liittää kysymykseen mukaan ja se pysyy läpi kurssin samana.
 
-Näiden alapuolelta löytyy **Peru**-painike, jolla tehdyt muutokset unohdetaan ja käyttäjä palaa takaisin kurssin asetusnäkymään. Sekä **Lähetä**-painike, jota klikatessa lisäkentän asetukset tallennetaan.
+Näiden alapuolelta löytyy **Peru**-painike, jolla tehdyt muutokset unohdetaan ja käyttäjä palaa takaisin kurssin asetusnäkymään. Sekä **Tallenna**-painike, jota klikatessa lisäkentän asetukset tallennetaan.
 
 Luodun lisäkentän voi poistaa klikkaamalla näkymän oikeassa yläreunassa olevaa **Poista**-painiketta.
 
