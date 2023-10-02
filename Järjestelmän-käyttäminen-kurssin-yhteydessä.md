@@ -14,7 +14,7 @@ Tukki-tikettijärjestelmästä voi olla hyötyä kurssilla näihin kaikkiin kolm
 
 - Teknologian rooli on tukea opettajien ja oppilaiden välistä kommunikaatiota. Otetaan huomioon useampi opettaja ja tuetaan heidän välistä yhteistyötä.
 - Etäopiskelua nostetaanko esille? On kuitenkin etäopiskelua ajatellen suunniteltu?
-- Skaalautuvuus. Soveltuu myös isompiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
+- Skaalautuvuus. Soveltuu myös suurempiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
 
 Tukki-tikettijärjestelmän pääasiallisena tarkoituksena on luoda mahdollisimman matalan kynnyksen kommunikointikanava yksittäisten opiskelijoiden ja kaikkien kurssin opettajien välille. Eli yksittäisen opiskelijan kysymä kysymys välitetään kaikille kurssin opettajille. Järjestelmän avulla voidaan myös seurata kysymyksen etenemistä eli opiskelija näkee, että onko hänen kysymyksensä saavuttanut edes yhden opettajan huomion. Opettajien kannalta tämä helpottaa siten, että järjestelmän kautta muutkin opettajat näkevät, että onko joku jo vastannut kysyttyyn kysymykseen. Näin vältetään sähköpostitse tapahtuva turha kysymyksen pallottelu opettajien ja opiskelijoiden välillä.
 
