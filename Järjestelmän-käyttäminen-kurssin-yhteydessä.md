@@ -20,13 +20,13 @@ Usein opiskelijat kysyvät samoja kysymyksiä keskenään tietämättä toistens
 
 Opiskelijoiden kysymyksistä puuttuu usein avunannon kannalta olennaista tietoa. Tämän huomion opettajat ovat tehneet aiemmin, että esimerkiksi ohjelmointikursseilla opiskelijoiden kysymyksistä saattaa puuttua linkki kurssilla käytettyyn GitHubissa säilöttyyn lähdekoodiin, tiedot ohjelmointiympäristöstä tai tarkemmat virheviestit. Myös ihan perusasiat, kuten tehtävän numerokin voi puuttua. Kysymysten täyttämisen ohjaaminen järjestelmässä olevan muokattavan kysymyslomakkeen muodossa auttaa sekä opettajaa että kysymyksen kysynyttä opiskelijaa.
 
-Opettajan näkökulmasta kattavat tiedot liittyen kysymykseen nopeuttavat heidän vastaamisnopeutta. Eli opettajat pääsevät nopeammin kiinni ongelman ytimeen ja näin vastaaminen on nopeampaa mutta myös kuluttaa vähemmän opettajan aikaa.
+Opettajan näkökulmasta kattavat tiedot liittyen kysymykseen nopeuttavat heidän vastaamisnopeuttansa. Eli opettajat pääsevät nopeammin kiinni ongelman ytimeen ja näin vastaaminen on nopeampaa mutta myös kuluttaa vähemmän opettajan aikaa.
 
 Opiskelijat näkevät kysymyslomaketta täyttäessä, että millaiset tiedot ovat olennaisia kysymykseen vastaamisen näkökulmasta. Tämä tieto auttaa opiskelijoita myös tulevaisuudessa, kun heidän pitää kouluympäristön ulkopuolella pyytää apua ohjelmointiongelmiin. Tämän vuoksi opettajien onkin tärkeää pohtia, että mitkä ovat ne oleelliset lisätiedot, joita mahdollisesti tarvitaan kysymyksiin vastaamiseen. Opiskelijoita ei saa pakottaa vastaamaan turhiin kysymyksiin, mutta toisaalta on tärkeää tukea ja ohjata kysymyksien kysymisprosessia siten, että kysymyksissä on mukana siihen liittyvää olennaista tietoa.
 
 ## Vertaistuen toteuttaminen järjestelmän avulla
 
-Opiskelijoiden välistä vertaistuen antamista hyödyntämällä ylemman vuosikurssin opiskelijoita on mahdollista toteuttaa järjestelmän avulla. Tässä tilanteessa opettaja antaa tietyille valituille opiskelijoille oikeudet järjestelmään toimia opettajan roolissa, jolloin nämä opiskelijat voivat vastailla opiskelijoiden kysymyksiin ja sitä kautta olla mukana antamassa tukea toisille opiskelijoille.
+Opiskelijoiden välistä vertaistuen antamista hyödyntämällä ylemmän vuosikurssin opiskelijoita on mahdollista toteuttaa järjestelmän avulla. Tässä tilanteessa opettaja antaa tietyille valituille opiskelijoille oikeudet järjestelmään toimia opettajan roolissa, jolloin nämä opiskelijat voivat vastailla opiskelijoiden kysymyksiin ja sitä kautta olla mukana antamassa tukea toisille opiskelijoille.
 
 Opettajan oikeuksien antaminen järjestelmään tapahtuu helposti antamalla valituille opiskelijoille Moodlen kurssialueella esimerkiksi "opettaja ilman muokkausoikeutta"-tason oikeudet. Tällöin kyseisen roolin omaavat opiskelijat eivät saa rajattomia oikeuksia Moodlen kurssialueelle, mutta Tukki-tikettijärjestelmään tulee käyttöön opettajan oikeudet. Tällöin kyseiset käyttäjät:
 - saavat kaikkien opiskelijoiden kysymykset näkyviin ja voivat vastata niihin
