@@ -11,7 +11,7 @@ Ennen Tukki-tikettijärjestelmän käyttöönottoa kurssin opettajien olisi hyv�
 - halutaanko kurssilla toteuttaa vertaistukea?
 
 Tukki-tikettijärjestelmästä voi olla hyötyä kurssilla näihin kaikkiin kolmeen yllä mainittuun asiaan. Monilla kursseilla järjestetään erilaista ohjausta, esimerkiksi viikoittaisia harjoituksia, jolloin käydään läpi kyseisen viikon tehtävien sisältöä. Näissä tilaisuuksissa opettajilla on hyvä tilaisuus käydä läpi yleisimpiä ongelmia, joihin opiskelijat ovat törmänneet kurssin aikana. Tukki-tikettijärjestelmän kautta kurssin kysymykset tulevat keskitetysti, joten opettajan on helppoa seurata järjestelmän kautta, että millaisiin ongelmiin opiskelijat ovat törmänneet kurssin aikana ja saada sitä kautta ideoita siihen, mitä asioita kannattaa käydä läpi harjoitustilaisuuksissa.
-- teknologian rooli on tukea opettajien ja oppilaiden välistä kommunikaatiota.
+- teknologian roolina on tukea opettajien ja oppilaiden välistä kommunikaatiota. Otetaan huomioon useampi opettaja tuetaan heidän yhteistyötä.
 
 Tukki-tikettijärjestelmän pääasiallisena tarkoituksena on luoda mahdollisimman matalan kynnyksen kommunikointikanava yksittäisten opiskelijoiden ja kaikkien kurssin opettajien välille. Eli yksittäisen opiskelijan kysymä kysymys välitetään kaikille kurssin opettajille. Järjestelmän avulla voidaan myös seurata kysymyksen etenemistä eli opiskelija näkee, että onko hänen kysymyksensä saavuttanut edes yhden opettajan huomion. Opettajien kannalta tämä helpottaa siten, että järjestelmän kautta muutkin opettajat näkevät, että onko joku jo vastannut kysyttyyn kysymykseen. Näin vältetään sähköpostitse tapahtuva turha kysymyksen pallottelu opettajien ja opiskelijoiden välillä.
 
