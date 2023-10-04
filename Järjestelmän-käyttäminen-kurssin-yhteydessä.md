@@ -26,6 +26,7 @@ Kommentit:
  - Opettajien tulisi kurssin alussa näyttää ja ohjeistaa opiskelijoille, miten järjestelmää käytetään.
  - Tämän jälkeen opiskelijoille olisi hyvä antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Jää paremmin mieleen, kun on itse käyttänyt ja kynnys käyttää uutta ohjelmaa on pienempi, kun jos sitä on itse käyttänyt.
 - Samoin näytetään, mistä opiskelijat voivat saada apua järjestelmän käyttöön.
+- Voi laittaa, että järjestelmän avulla on mahdollista myös kerätä palautetta opetuksesta sisällyttämällä kysymyslomakkeeseen sellainen vaihtoehto.
 
 ## Opiskelijoiden kysymysten tekemisen tukeminen järjestelmän avulla
 
