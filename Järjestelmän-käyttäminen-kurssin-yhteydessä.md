@@ -19,7 +19,8 @@ Usein opiskelijat kysyvät samoja kysymyksiä keskenään tietämättä toistens
 Kommentit:
 - Teknologian roolina mallissa on tukea opettajien ja oppilaiden välistä kommunikaatiota. Otetaan huomioon useampi opettaja ja helpotetaan heidän ja oppilaiden välistä kommunikaatiota.
 - Etäopiskelua ehkä syytä nostaa esiin? On kuitenkin etäopiskelua ajatellen suunniteltu. 
-- Skaalautuvuus. Soveltuu suurempiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
+- Skaalautuvuus: Soveltuu suurempiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
+- Tukee opiskelijoiden itseopiskelua.
 
 - Opetuksen suunniteltusta: Jos järjestelmää käyttää, niin opiskelijoille on suositeltavaa kurssin alussa ohjeistaa lähettämään opettajille tulevat opetukseen ja ohjaukseen liittyvät kysymykset tämän kommunikaatiokanavan kautta. Muuten voi suuri osa kysymyksistä tulla edelleen vanhasta tottumuksesta sähköpostilla ja silloin paljon järjestelmän käytön hyödyistä jää toteutumatta.
  - Opettajien tulisi kurssin alussa näyttää ja ohjeistaa opiskelijoille, miten järjestelmää käytetään. Opiskelijoille olisi hyvä myös antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Ohjeistus jää tällöin paremmin mieleen ja kynnys käyttää ohjelmaa on pienempi, kun jos sitä on itse käyttänyt. Opettajien tulisi näyttää, mistä opiskelijat voivat saada tarvittaessa apua järjestelmän käyttöön.
