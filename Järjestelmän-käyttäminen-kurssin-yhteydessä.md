@@ -17,7 +17,7 @@ Tukki-tikettijärjestelmän pääasiallisena tarkoituksena on luoda mahdollisimm
 Usein opiskelijat kysyvät samoja kysymyksiä keskenään tietämättä toistensa ongelmista. Kysymykset voivat myös liittyä hieman erilaisiin ongelmiin, jotka kuitenkin johtuvat samasta juurisyystä. Kysymysten muotoilussa voi myös olla eroja. Opettaja voi ottaa järjestelmän avulla yhden tietyn kysymyksen ja luoda siitä järjestelmän sisällä uuden usein kysytyn kysymyksen, joka sisältää itse ongelman sekä opettajan siihen luoman vastauksen. Näin opiskelijat voivat katsoa näitä usein kysyttyjä kysymyksiä läpi ennen kysymyksen kysymistä, jolloin vastaus opiskelijan ongelmaan voi löytyä jo ennen kysymistä. Usein kysyttyjen kysymysten etuna on myös se, että nämä kysymys-vastaus parit ovat opettajan luomia ja sitä kautta luotettavia.
 
 Kommentit:
-- Teknologian rooli on tukea opettajien ja oppilaiden välistä kommunikaatiota. Otetaan huomioon useampi opettaja ja helpotetaan heidän ja oppilaiden välistä kommunikaatiota.
+- Teknologian roolina mallissa on tukea opettajien ja oppilaiden välistä kommunikaatiota. Otetaan huomioon useampi opettaja ja helpotetaan heidän ja oppilaiden välistä kommunikaatiota.
 - Etäopiskelua ehkä syytä nostaa esiin? On kuitenkin etäopiskelua ajatellen suunniteltu. 
 - Skaalautuvuus. Soveltuu suurempiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
 
