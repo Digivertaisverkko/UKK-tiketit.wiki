@@ -12,6 +12,8 @@ Ennen Tukki-tikettijärjestelmän käyttöönottoa kurssin opettajien olisi hyv�
 
 Tukki-tikettijärjestelmästä voi olla hyötyä kurssilla näihin kaikkiin kolmeen yllä mainittuun asiaan. Monilla kursseilla järjestetään erilaista ohjausta, esimerkiksi viikoittaisia harjoituksia, jolloin käydään läpi kyseisen viikon tehtävien sisältöä. Näissä tilaisuuksissa opettajilla on hyvä tilaisuus käydä läpi yleisimpiä ongelmia, joihin opiskelijat ovat törmänneet kurssin aikana. Tukki-tikettijärjestelmän kautta kurssin kysymykset tulevat keskitetysti, joten opettajan on helppoa seurata järjestelmän kautta, millaisiin ongelmiin opiskelijat ovat törmänneet kurssin aikana, ja saada sitä kautta ideoita siihen, mitä asioita kannattaa käydä läpi harjoitustilaisuuksissa.
 
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/4bf80e64-b681-4938-8262-3be8c459394a)
+
 Tukki-tikettijärjestelmän pääasiallisena tarkoituksena on luoda mahdollisimman matalan kynnyksen kommunikointiväylä yksittäisten opiskelijoiden ja kaikkien kurssin opettajien välille. Eli yksittäisen opiskelijan kysymä kysymys välitetään kaikille kurssin opettajille ja kysymykset tulevat keskitetysti yhteen paikkaan. Järjestelmän avulla voidaan myös seurata kysymyksen etenemistä eli opiskelija näkee, että onko hänen kysymyksensä saavuttanut edes yhden opettajan huomion. Opettajien kannalta tämä helpottaa siten, että järjestelmän kautta muutkin opettajat näkevät, että onko joku jo vastannut kysyttyyn kysymykseen, tai onko jokin kysymys edelleen vastaamatta. Näin vältetään sähköpostitse tapahtuva turha kysymyksen pallottelu opettajien ja opiskelijoiden välillä ja helpotetaan opettajien mahdollisuutta vastata kysymyksiin. Tämä helpottaa kommunikoinnin haasteita etenkin sellaisilla kursseilla, joilla on suuret opiskelijamäärät ja joissa opetus tapahtuu pääosin etänä.
 
 Usein opiskelijat kysyvät samoja kysymyksiä keskenään tietämättä toistensa ongelmista. Kysymykset voivat myös liittyä hieman erilaisiin ongelmiin, jotka kuitenkin johtuvat samasta juurisyystä. Kysymysten muotoilussa voi myös olla eroja. Opettaja voi ottaa järjestelmän avulla yhden tietyn kysymyksen ja luoda siitä järjestelmän sisällä uuden usein kysytyn kysymyksen, joka sisältää itse ongelman sekä opettajan siihen luoman vastauksen. Näin opiskelijat voivat katsoa näitä usein kysyttyjä kysymyksiä läpi ennen kysymyksen kysymistä, jolloin vastaus opiskelijan ongelmaan voi löytyä jo ennen kysymistä. Usein kysyttyjen kysymysten etuna on myös se, että nämä kysymys-vastaus parit ovat opettajan luomia ja sitä kautta luotettavia.
@@ -35,6 +37,8 @@ Opiskelijoita ohjattu kysymysten täyttäminen auttaa opiskelijoita näkemään,
 
 ## Vertaistuen toteuttaminen järjestelmän avulla
 
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/6a0e880e-7a46-419d-b21b-a759fe57cc9e)
+
 Opiskelijoiden välistä vertaistuen antamista hyödyntämällä esimerkiksi ylemmän vuosikurssin opiskelijoita on mahdollista toteuttaa järjestelmän avulla. Tässä tilanteessa opettaja antaa tietyille valituille opiskelijoille oikeudet järjestelmään toimia opettajan roolissa, jolloin nämä opiskelijat voivat vastailla opiskelijoiden kysymyksiin ja sitä kautta olla mukana antamassa tukea toisille opiskelijoille.
 
 Opettajan oikeuksien antaminen järjestelmään tapahtuu antamalla valituille opiskelijoille Moodlen kurssialueella esimerkiksi "opettaja ilman muokkausoikeutta"-tason oikeudet. Tällöin kyseisen roolin omaavat opiskelijat eivät saa rajattomia oikeuksia Moodlen kurssialueelle, mutta Tukki-tikettijärjestelmään tulee käyttöön opettajan oikeudet. Tällöin kyseiset käyttäjät:
@@ -45,6 +49,8 @@ Opettajan oikeuksien antaminen järjestelmään tapahtuu antamalla valituille op
 Ennen kuin opettajat päättävät hyödyntää vertaistukea yllä kuvatulla tavalla, niin opettajien olisi hyvä kommunikoida asiasta selkeästi opiskelijoille. Opiskelijoille tulisi siis ilmoittaa jollain tavalla, että vertaistukea antavat henkilöt myös toimivat opettajan roolissa Tukki-tikettijärjestelmän kurssialueella. Näin opiskelijoille ei tule yllätyksenä, jos heidän kysymyksiinsä vastaakin joku muu henkilö, kuin kurssin varsinainen opettaja.
 
 ## Järjestelmän hyödyntäminen työharjoitteluiden ohjaamisen tukena
+
+![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/ea80a633-ae59-4010-ba11-cd59fe7da4c7)
 
 Usein opiskelijoilla on kysymyksiä liittyen työharjoitteluun työharjoittelun aikana, ja moniin kysymyksiin olisi hyvä saada vastauksia joko ohjaavalta opettajalta tai työharjoittelupaikan tarjoavan yrityksen edustajalta. Tällaiset kysymykset voivat liittyä esimerkiksi työelämässä tarvittavien taitojen, kuten ohjelmistotestaamisen, kehittämiseen. Eli opiskelija voi kysyä työharjoittelun opettajavastaavalta sekä työharjoittelupaikan edustajalta vinkkejä tai opiskelumateriaalia tähän liittyen, jolloin sekä opettaja että yrityksen edustaja voi saman järjestelmän välillä ohjata opiskelijaa yhdessä etänä tällaisessa tilanteessa.
 
