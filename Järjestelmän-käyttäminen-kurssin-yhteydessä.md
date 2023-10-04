@@ -25,6 +25,7 @@ Kommentit:
  - Muuten voi suuri osa kysymyksistä tulla vanhasta tottumuksesta edelleen sähköpostilla ja silloin paljon järjestelmän hyötyä menetetään.
  - Opettajien tulisi kurssin alussa näyttää ja ohjeistaa opiskelijoille, miten järjestelmää käytetään.
  - Tämän jälkeen opiskelijoille olisi hyvä antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Jää paremmin mieleen, kun on itse käyttänyt ja kynnys käyttää uutta ohjelmaa on pienempi, kun jos sitä on itse käyttänyt.
+- Samoin näytetään, mistä opiskelijat voivat saada apua järjestelmän käyttöön.
 
 ## Opiskelijoiden kysymysten tekemisen tukeminen järjestelmän avulla
 
