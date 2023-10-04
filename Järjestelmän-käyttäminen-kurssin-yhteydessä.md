@@ -24,8 +24,8 @@ Kommentit:
 - Hankehakemuksessa on "Malli kattaa opetuksen ja ohjauksen suunnittelun". Siihen liittyen voi laittaa esim:
 - Opetuksen suunniteltusta opettajille suositus, että jos järjestelmää käyttää, niin opiskelijoille ohjestettaisiin kurssin alussa esittämään opettajille tulevat kysymykset tämän kommunikaatiokanavan kautta.
  - Muuten voi suuri osa kysymyksistä tulla vanhasta tottumuksesta edelleen sähköpostilla ja silloin paljon järjestelmän hyötyä menetetään.
- - Myöskin opettajien tulisi näyttää ja ohjeistaa, miten järjestelmää käytetään.
- - Opiskelijoille olisi hyvä antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Voi olla kynnystä käyttää uutta ohjelmaa, jos sitä ei ole koskaan käyttänyt. Oppiminen jää mieleen paremmin, kun sitä itse käyttänyt.
+ - Opettajien tulisi näyttää ja ohjeistaa aluksi, miten järjestelmää käytetään.
+ - Tämän jälkeen opiskelijoille olisi hyvä antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Voi olla kynnystä käyttää uutta ohjelmaa, jos sitä ei ole koskaan käyttänyt. Oppiminen jää mieleen paremmin, kun sitä itse käyttänyt.
 
 ## Opiskelijoiden kysymysten tekemisen tukeminen järjestelmän avulla
 
