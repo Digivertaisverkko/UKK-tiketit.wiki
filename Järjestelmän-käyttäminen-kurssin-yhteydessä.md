@@ -53,3 +53,19 @@ Usein opiskelijoilla on kysymyksiä liittyen työharjoitteluun työharjoittelun 
 Tukki-tikettijärjestelmän näkökulmasta on kaksi eri mahdollisuutta lisätä yrityksen edustaja järjestelmän käyttäjäksi. Ensimmäinen keino on lisätä yrityksen edustaja opettajan oikeuksilla Moodle-kurssille, jonka kautta työharjoittelua pyöritetään. Toinen vaihtoehto on kutsua yrityksen edustaja ulkoisena käyttäjänä Tukki-tikettijärjestelmän kurssialueelle, jolloin kyseinen käyttäjä saa omat henkilökohtaiset tunnukset kirjautumista varten. Tällöin yrityksen edustajaa ei tarvitse lisätä Moodleen kurssialueelle.
 
 Kun järjestelmää käytetään työharjoittelun yhteydessä, niin on tärkeää, että opettajat, opiskelijat että työharjoittelun järjestävä yritys keskustelee ja tekee selkeät pelisäännöt. Erityisesti suosittelemme pohtimaan sitä, että mitä Tukki-tikettijärjestelmässä saadaan keskustella? Sillä Tukki-tikettijärjestelmän opiskelijoiden kysymykset ovat näkyvillä KAIKILLE kurssialueen opettajan oikeudet omaavilla käyttäjillä. Eli on hyvä varmistaa, ettei yrityksen sisäisiä asioita vuodeta tätä kautta ulos esimerkiksi toisten yritysten edustajille.
+
+##Opiskelijoiden perehdyttäminen järjestelmän käyttöön
+
+Opettajien kannattaa ottaa Tukki-tikettijärjestelmä kurssilla käyttöön heti kurssin alussa ja kommunikoida sen tarkoitus opiskelijoille selkeästi. Esimerkiksi seuraavat asiat on syytä tuoda opiskelijoille tiedoksi:
+- Mistä järjestelmän löytää opetusjärjestelmän kurssialueelta.
+- Missä tilanteessa järjestelmää tulisi käyttää sekä mitä muita kommunikointiväyliä kurssilla käytetään ja missä tilanteessa. Muista, että Tukki-tikettijärjestelmä on tarkoitettu yksittäisen opiskelijan ja kurssin kaikkin opettajien (myös muiden opettajan oikeuden omaavien käyttäjien) väliseen kommunikointiin.
+- Kurssin muut opiskelijat eivät näe toisten opiskelijoiden luomia kysymyksiä.
+- Opettajat tulevat lisäämään järjestelmään usein kysyttyjä kysymyksiä, joista voi olla apua opiskelijoille.
+- Osa usein kysytyistä kysymyksistä voi perustua oikeaan opiskelijan kysymään kysymykseen, mutta opettaja anonymisoi kysymyksen sekä muokkaa sitä tarvittaessa. Alkuperäisen kysyjän nimi ei näy tai tule ilmi usein kysytystä kysymyksestä.
+- Jokaiselle järjestelmää käyttävälle opiskelijalle luodaan oma tili Tukki-tikettijärjestelmään oppimisjärjestelmästä saaduilla tiedoilla. Tunnukset vaaditaan kysymysten kysymiseen, mutta usein kysytyt kysymykset ovat kaikkien nähtävillä myös ilman kirjautumista.
+- Linkki Tukki-tikettijärjestelmän ohjesivulle: https://github.com/Digivertaisverkko/UKK-tiketit/wiki
+- Tukki-tikettijärjestelmä vaatii kolmannen osapuolen evästeet toimiakseen ja järjestelmä toimii ainoastaan Google Chrome, Mozilla Firefox ja Microsoft Edge -selaimilla. Myös yksityisen selaamisen tila ei toimi.
+
+Yllä olevien asioiden lisäksi opettajan olisi myös hyvä tehdä kurssin alkua varten yksi tai useampi usein kysytty kysymys valmiiksi. Nämä usein kysytyt kysymykset voivat olla edellisiltä kurssitoteutuksilta tai sitten uusia liittyen sen hetkiseen kurssitoteutukseen. Tämän lisäksi opettajien kannattaa kurssin alussa pyytää opiskelijoita avaamaan Tukki-tikettijärjestelmä joko kirjautumattomana käyttäjänä tai luoden tunnukset järjestelmään, ja pyytää heitä tarkastamaan että käyttäjät pääsevät järjestelmään sisään. Samalla on hyvä myös tarkastaa, että jokainen käyttäjä saa usein kysytyn kysymyksen auki.
+
+Tämän lisäksi opettajien kannattaa heti kurssin alussa pyytää opiskelijoita lähettämään järjestelmän kautta kaikki mieltä askarruttavat kysymykset kurssiin liittyen, jos heillä on sellaisia. Opettajat voivat myös pyytää opiskelijoita lähettämään testikysymyksen järjestelmän kautta, mutta tällöin kurssin opettajille tulee todella monta (mahdollisesti) turhaa kysymystä ja myös sähköpostiin ilmoitukset niistä. Sen vuoksi tämä ei ole suositeltava tapa toimia etenkään sellaisilla kursseilla, joissa on suuret opiskelijamäärät.
