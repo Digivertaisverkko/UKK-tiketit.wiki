@@ -54,7 +54,7 @@ Tukki-tikettijärjestelmän näkökulmasta on kaksi eri mahdollisuutta lisätä 
 
 Kun järjestelmää käytetään työharjoittelun yhteydessä, niin on tärkeää, että opettajat, opiskelijat että työharjoittelun järjestävä yritys keskustelee ja tekee selkeät pelisäännöt. Erityisesti suosittelemme pohtimaan sitä, että mitä Tukki-tikettijärjestelmässä saadaan keskustella? Sillä Tukki-tikettijärjestelmän opiskelijoiden kysymykset ovat näkyvillä KAIKILLE kurssialueen opettajan oikeudet omaavilla käyttäjillä. Eli on hyvä varmistaa, ettei yrityksen sisäisiä asioita vuodeta tätä kautta ulos esimerkiksi toisten yritysten edustajille.
 
-##Opiskelijoiden perehdyttäminen järjestelmän käyttöön
+## Opiskelijoiden perehdyttäminen järjestelmän käyttöön
 
 Opettajien kannattaa ottaa Tukki-tikettijärjestelmä kurssilla käyttöön heti kurssin alussa ja kommunikoida sen tarkoitus opiskelijoille selkeästi. Esimerkiksi seuraavat asiat on syytä tuoda opiskelijoille tiedoksi:
 - Mistä järjestelmän löytää opetusjärjestelmän kurssialueelta.
@@ -65,6 +65,8 @@ Opettajien kannattaa ottaa Tukki-tikettijärjestelmä kurssilla käyttöön heti
 - Jokaiselle järjestelmää käyttävälle opiskelijalle luodaan oma tili Tukki-tikettijärjestelmään oppimisjärjestelmästä saaduilla tiedoilla. Tunnukset vaaditaan kysymysten kysymiseen, mutta usein kysytyt kysymykset ovat kaikkien nähtävillä myös ilman kirjautumista.
 - Linkki Tukki-tikettijärjestelmän ohjesivulle: https://github.com/Digivertaisverkko/UKK-tiketit/wiki
 - Tukki-tikettijärjestelmä vaatii kolmannen osapuolen evästeet toimiakseen ja järjestelmä toimii ainoastaan Google Chrome, Mozilla Firefox ja Microsoft Edge -selaimilla. Myös yksityisen selaamisen tila ei toimi.
+
+Jos opiskelijoille ei kommunikoida selkeästi yllä olevia asioita ja etenkään Tukki-tikettijärjestelmän roolia yksittäisen opiskelijan ja opettajien välisessä kommunikoinnissa, niin tällöin opiskelijat käyttävät sellaisia kommunikointiväyliä, joihin he ovat tottuneet. Eli esimerkiksi kysymysten kysymiseen sähköpostitse. Kuitenkaan opiskelijoilta ei tule kieltää muiden kommunikointiväylien käyttöä, vaan enemmänkin tarjota vaihtoehtoisia tapoja kommunikoida ja opiskelija voi itse valita itselleen parhaiten sopivan vaihtoehdon näistä.
 
 Yllä olevien asioiden lisäksi opettajan olisi myös hyvä tehdä kurssin alkua varten yksi tai useampi usein kysytty kysymys valmiiksi. Nämä usein kysytyt kysymykset voivat olla edellisiltä kurssitoteutuksilta tai sitten uusia liittyen sen hetkiseen kurssitoteutukseen. Tämän lisäksi opettajien kannattaa kurssin alussa pyytää opiskelijoita avaamaan Tukki-tikettijärjestelmä joko kirjautumattomana käyttäjänä tai luoden tunnukset järjestelmään, ja pyytää heitä tarkastamaan että käyttäjät pääsevät järjestelmään sisään. Samalla on hyvä myös tarkastaa, että jokainen käyttäjä saa usein kysytyn kysymyksen auki.
 
