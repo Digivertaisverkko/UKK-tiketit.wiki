@@ -12,13 +12,20 @@ Ennen Tukki-tikettijärjestelmän käyttöönottoa kurssin opettajien olisi hyv�
 
 Tukki-tikettijärjestelmästä voi olla hyötyä kurssilla näihin kaikkiin kolmeen yllä mainittuun asiaan. Monilla kursseilla järjestetään erilaista ohjausta, esimerkiksi viikoittaisia harjoituksia, jolloin käydään läpi kyseisen viikon tehtävien sisältöä. Näissä tilaisuuksissa opettajilla on hyvä tilaisuus käydä läpi yleisimpiä ongelmia, joihin opiskelijat ovat törmänneet kurssin aikana. Tukki-tikettijärjestelmän kautta kurssin kysymykset tulevat keskitetysti, joten opettajan on helppoa seurata järjestelmän kautta, että millaisiin ongelmiin opiskelijat ovat törmänneet kurssin aikana ja saada sitä kautta ideoita siihen, mitä asioita kannattaa käydä läpi harjoitustilaisuuksissa.
 
-- Teknologian rooli on tukea opettajien ja oppilaiden välistä kommunikaatiota. Otetaan huomioon useampi opettaja ja tuetaan heidän välistä yhteistyötä.
-- Etäopiskelua nostetaanko esille? On kuitenkin etäopiskelua ajatellen suunniteltu. 
-- Skaalautuvuus. Soveltuu suurempiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
-
 Tukki-tikettijärjestelmän pääasiallisena tarkoituksena on luoda mahdollisimman matalan kynnyksen kommunikointikanava yksittäisten opiskelijoiden ja kaikkien kurssin opettajien välille. Eli yksittäisen opiskelijan kysymä kysymys välitetään kaikille kurssin opettajille. Järjestelmän avulla voidaan myös seurata kysymyksen etenemistä eli opiskelija näkee, että onko hänen kysymyksensä saavuttanut edes yhden opettajan huomion. Opettajien kannalta tämä helpottaa siten, että järjestelmän kautta muutkin opettajat näkevät, että onko joku jo vastannut kysyttyyn kysymykseen. Näin vältetään sähköpostitse tapahtuva turha kysymyksen pallottelu opettajien ja opiskelijoiden välillä.
 
 Usein opiskelijat kysyvät samoja kysymyksiä keskenään tietämättä toistensa ongelmista. Kysymykset voivat myös liittyä hieman erilaisiin ongelmiin, jotka kuitenkin johtuvat samasta juurisyystä. Kysymysten muotoilussa voi myös olla eroja. Opettaja voi ottaa järjestelmän avulla yhden tietyn kysymyksen ja luoda siitä järjestelmän sisällä uuden usein kysytyn kysymyksen, joka sisältää itse ongelman sekä opettajan siihen luoman vastauksen. Näin opiskelijat voivat katsoa näitä usein kysyttyjä kysymyksiä läpi ennen kysymyksen kysymistä, jolloin vastaus opiskelijan ongelmaan voi löytyä jo ennen kysymistä. Usein kysyttyjen kysymysten etuna on myös se, että nämä kysymys-vastaus parit ovat opettajan luomia ja sitä kautta luotettavia.
+
+Kommentit:
+- Teknologian rooli on tukea opettajien ja oppilaiden välistä kommunikaatiota. Otetaan huomioon useampi opettaja ja helpotetaan heidän ja oppilaiden välistä kommunikaatiota.
+- Etäopiskelua ehkä syytä nostaa esiin? On kuitenkin etäopiskelua ajatellen suunniteltu. 
+- Skaalautuvuus. Soveltuu suurempiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
+
+- Hankehakemuksessa on "Malli kattaa opetuksen ja ohjauksen suunnittelun". Siihen liittyen voi laittaa esim:
+- Opetuksen suunniteltusta opettajille suositus, että jos järjestelmää käyttää, niin opiskelijoille ohjestettaisiin kurssin alussa esittämään opettajille tulevat kysymykset tämän kommunikaatiokanavan kautta.
+ - Muuten voi suuri osa kysymyksistä tulla vanhasta tottumuksesta edelleen sähköpostilla ja silloin paljon järjestelmän hyötyä menetetään.
+ - Myöskin opettajien tulisi näyttää ja ohjeistaa, miten järjestelmää käytetään.
+ - Opiskelijoille olisi hyvä antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Voi olla kynnystä käyttää uutta ohjelmaa, jos sitä ei ole koskaan käyttänyt. Oppiminen jää mieleen paremmin, kun sitä itse käyttänyt.
 
 ## Opiskelijoiden kysymysten tekemisen tukeminen järjestelmän avulla
 
