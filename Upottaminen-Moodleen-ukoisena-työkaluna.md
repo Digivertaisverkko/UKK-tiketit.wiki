@@ -1,5 +1,9 @@
 Järjestelmä voidaan upottaa Moodleen ulkoisena työkaluna kahdella eri tavalla. Jos olet Moodle-ylläpitäjä, niin suosittelemme upottamaan järjestelmän Moodleen käyttämällä LTI1.3:sta. Lisätietoa tästä löytyy UKK-tiketit-backend repon [READMESTA](https://github.com/Digivertaisverkko/UKK-tiketit-backend#integroiminen-moodleen).
 
+Järjestelmä on syytä upottaa kurssialueelle näkyvälle paikalle kurssialueen etusivulle. Moodlen kurssialueelle oletuksena luodulle etusivulle järjestelmän linkin voi sijoittaa esimerkiksi "Uutiset"-linkin alapuolelle heti kurssialueen yläosaan. Tärkeintä on se, että järjestelmä on helposti löydettävissä ja että se on näkyvällä paikalla. Järjestelmän linkissä voi käyttää ihan vain järjestelmän nimeä "Tukki" tai siihen voi lisätä lyhyesti järjestelmän roolin kurssilla toteutettavasta kommunikoinnista, esimerkiksi "Tukki (Opiskelija-Opettajat)".
+
+Järjestelmän upottamisen lisäksi opettajien kannattaa tutustua ohjeistukseen, miten [järjestelmää kannattaa käyttää kurssilla](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/J%C3%A4rjestelm%C3%A4n-k%C3%A4ytt%C3%A4minen-kurssin-yhteydess%C3%A4).
+
 ## Järjestelmän lisääminen kurssialueelle "ulkoinen työkalu" aktiviteettina
 
 Järjestelmän upottaminen Moodleen ulkoisena työkaluna on helppoa. Tarvitset ainoastaan opettajan muokkaamisoikeudet kurssialueelle. Tämä ohje on tehty käyttäen Oulun yliopiston ja Oulun Ammattikorkeakoulun Moodle-instanssia. Toimintojen ja asetusten paikat ja nimet voivat olla eri instansseissa eri paikoissa ja eri tavalla, joten ota tämä huomioon ohjeita lukiessa. Ennen käyttöönottoa, ota yhteys Tukki-tikettijärjestelmän ylläpitäjiin saadaksesi tarvittavat asetukset ja mahdolliset lisäohjeet järjestelmän käyttöönottoon.
