@@ -22,10 +22,10 @@ Kommentit:
 - Skaalautuvuus: Soveltuu suurempiin oppimisryhmiin, joissa kommunikaation haasteet korostuvat.
 - Tukee opiskelijoiden itseopiskelua.
 - Opetuksen suunniteltusta:
-Jos järjestelmää käyttää, niin opiskelijoille on suositeltavaa kurssin alussa ohjeistaa lähettämään opettajille tulevat opetukseen ja ohjaukseen liittyvät kysymykset tämän kommunikaatiokanavan kautta. Muuten voi suuri osa kysymyksistä tulla edelleen vanhasta tottumuksesta sähköpostilla ja silloin paljon järjestelmän käytön hyödyistä jää toteutumatta.
- - Opettajien tulisi kurssin alussa näyttää ja ohjeistaa opiskelijoille, miten järjestelmää käytetään. Opiskelijoille olisi hyvä myös antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Ohjeistus jää tällöin paremmin mieleen ja kynnys käyttää ohjelmaa on pienempi, kun jos sitä on itse käyttänyt. Opettajien tulisi näyttää, mistä opiskelijat voivat saada tarvittaessa apua järjestelmän käyttöön.
-- Opiskelijoille on hyvä ohjeistaa, missä ajassa he arvivoivat pystyvänsä vastaamaan opiskelijoiden esittämiin kysymyksiin.
-- Järjestelmän avulla on mahdollista myös kerätä palautetta opetuksesta sekä oppimisen arviointia sisällyttämällä kysymyslomakkeeseen sellainen vaihtoehto.
+Jos järjestelmää käyttää, niin opiskelijoille on suositeltavaa kurssin alussa ohjeistaa lähettämään opettajille tulevat opetukseen ja ohjaukseen liittyvät kysymykset tämän kommunikaatiokanavan kautta. Muuten voi suuri osa kysymyksistä tulla edelleen vanhasta tottumuksesta sähköpostilla ja silloin paljon järjestelmän käytön hyödyistä jää toteutumatta. **_DONE_**
+ - Opettajien tulisi kurssin alussa näyttää ja ohjeistaa opiskelijoille, miten järjestelmää käytetään. Opiskelijoille olisi hyvä myös antaa tehtäväksi lähettää järjestelmän kautta kysymys, niin sen käyttö tulee kaikille tutuksi. Ohjeistus jää tällöin paremmin mieleen ja kynnys käyttää ohjelmaa on pienempi, kun jos sitä on itse käyttänyt. Opettajien tulisi näyttää, mistä opiskelijat voivat saada tarvittaessa apua järjestelmän käyttöön. _**(DONE oma kappale. Testikysymyksen lähettämistä en suosittele, koska massakursseilla se on ongelmallista saada 420 "asd" tyyppistä kysymystä ":D". Opettajat eivät myöskään saa pakottaa opiskelijoita luomaan tunnuksia järjestelmään)**_
+- Opiskelijoille on hyvä ohjeistaa, missä ajassa he arvivoivat pystyvänsä vastaamaan opiskelijoiden esittämiin kysymyksiin. (DONE)
+- Järjestelmän avulla on mahdollista myös kerätä palautetta opetuksesta sekä oppimisen arviointia sisällyttämällä kysymyslomakkeeseen sellainen vaihtoehto. _**(Erkki: Ei. Tuolla ei oikein saa mitään relevanttia dataa ja palautetta varten on viralliset väylät olemassa)**_
 
 ## Opiskelijoiden kysymysten tekemisen tukeminen järjestelmän avulla
 
@@ -58,7 +58,8 @@ Kun järjestelmää käytetään työharjoittelun yhteydessä, niin on tärkeä�
 
 Opettajien kannattaa ottaa Tukki-tikettijärjestelmä kurssilla käyttöön heti kurssin alussa ja kommunikoida sen tarkoitus opiskelijoille selkeästi. Esimerkiksi seuraavat asiat on syytä tuoda opiskelijoille tiedoksi:
 - Mistä järjestelmän löytää opetusjärjestelmän kurssialueelta.
-- Missä tilanteessa järjestelmää tulisi käyttää sekä mitä muita kommunikointiväyliä kurssilla käytetään ja missä tilanteessa. Muista, että Tukki-tikettijärjestelmä on tarkoitettu yksittäisen opiskelijan ja kurssin kaikkin opettajien (myös muiden opettajan oikeuden omaavien käyttäjien) väliseen kommunikointiin.
+- Missä tilanteessa järjestelmää tulisi käyttää sekä mitä muita kommunikointiväyliä kurssilla käytetään ja missä tilanteessa. Muista, että Tukki-tikettijärjestelmä on tarkoitettu yksittäisen opiskelijan ja kurssin kaikkiin opettajien (myös muiden opettajan oikeuden omaavien käyttäjien) väliseen kommunikointiin.
+- Arvio siitä, missä ajassa tai mihin aikaan päivästä opettajat pyrkivät vastaamaan järjestelmän kautta kysyttyihin kysymyksiin.
 - Kurssin muut opiskelijat eivät näe toisten opiskelijoiden luomia kysymyksiä.
 - Opettajat tulevat lisäämään järjestelmään usein kysyttyjä kysymyksiä, joista voi olla apua opiskelijoille.
 - Osa usein kysytyistä kysymyksistä voi perustua oikeaan opiskelijan kysymään kysymykseen, mutta opettaja anonymisoi kysymyksen sekä muokkaa sitä tarvittaessa. Alkuperäisen kysyjän nimi ei näy tai tule ilmi usein kysytystä kysymyksestä.
