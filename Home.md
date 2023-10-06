@@ -8,7 +8,7 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 * Opiskelijoille ja opettajille mahdollisuus lukea kysymyksiä. Kysymyksiin voi liittää myös liitetiedostoja. Kysymyksen kysyjä voi myös muokata kysymystään jälkikäteen sekä poistaa sen halutessaan.
 * Opiskelijoille mahdollisuus lähettää kysymys kurssin opettajille. Kysymys on näkyvillä ainoastaan kurssin opettajille, eli muut kurssin opiskelijat eivät voi nähdä toistensa kysymyksiä. Opettajat sen sijaan näkevät kaikkien kurssin osallistujien kysymykset.
 * Opettajille mahdollisuus vastata opiskelijan kysymykseen yleisesti kommentoiden, pyytäen lisätietoa tai tarjoamalla ratkaisuehdotuksen. Opiskelijoille on ainoastaan mahdollista lisätä vastaus.
-* Opettajille mahdollisuuden lisätä usein kysytyn kysymyksen, joka on näkyvillä kaikille kurssille osallistujille. Usein kysytyn kysymyksen voi luoda joko tyhjästä, tai vaihtoehtoisesti käyttää opiskelijan luomaa kysymystä pohjana. Opettajat voivat myös muokata ja poistaa usein kysyttyjä kysymyksiä.
+* Opettajille mahdollisuuden lisätä usein kysytyn kysymyksen, joka on julkisesti nähtävillä. Usein kysytyn kysymyksen voi luoda joko tyhjästä, tai vaihtoehtoisesti käyttää opiskelijan luomaa kysymystä pohjana. Opettajat voivat myös muokata ja poistaa usein kysyttyjä kysymyksiä.
 * Opettajat voivat lisätä haluamiaan lisäkysymyksiä kysymyslomakkeelle ja asettaa niihin vastausvaihtoehtoja.
 * Järjestelmässä on tuki usealle eri käyttöliittymän kielelle. Tällä hetkellä tuettuna on suomi ja englanti.
 * Järjestelmä lähettää automaattisesti sähköposti-ilmoituksia.
