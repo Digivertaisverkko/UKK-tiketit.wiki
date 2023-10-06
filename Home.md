@@ -19,7 +19,7 @@ Järjestelmään on toteutettuna tällä hetkellä seuraavat ominaisuudet:
 
 Järjestelmän [Aloitusnäkymä](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Aloitusn%C3%A4kym%C3%A4), kun järjestelmän avaa Moodlen kautta:
 
-![image](https://github.com/Digivertaisverkko/UKK-tiketit/assets/113898258/626dbbf3-8791-476a-89d5-8f81b44f7349)
+![tukki](https://github.com/Digivertaisverkko/UKK-tiketit/assets/12832691/9e72cda7-8d48-49ab-bfb7-0bb8bb49faa4)
 
 Käyttöliittymän yläreunassa on sininen palkki, jossa vasemman laidan Tukki-logoa klikkaamalla pääsee aina kurssin aloitusnäkymään. Aloitusnäkymään pääsee myös klikkaamalla käyttöliittymästä löytyvää "**Alkuun**"-painiketta.
 
