@@ -11,6 +11,8 @@ Järjestelmä käyttää kolmannen osapuolen evästeitä kirjautumiseen ja kirja
 * Firefox
 * Microsoft Edge
 
+**Ratkaisu (opettajat):** Aseta Moodlessa kurssialueen opettajan roolissa työkalun oletusnäyttötavaksi "Uusi ikkuna" tai "Nykyinen ikkuna". Tällöin työkalu ei aseta kolmannen osapuolen evästeitä. Lisätietoa sivulla [Upottaminen Moodleen ulkoisena työkaluna](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Upottaminen-Moodleen-ukoisena-ty%C3%B6kaluna).
+
 ## Editorin kanssa on ongelmia!
 Katso sivulta [viestin kirjoittaminen](https://github.com/Digivertaisverkko/UKK-tiketit/wiki/Viestin-kirjoittaminen) ohjeita editorin käyttöön.
 
