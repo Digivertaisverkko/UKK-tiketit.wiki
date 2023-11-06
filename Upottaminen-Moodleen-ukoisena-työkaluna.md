@@ -14,7 +14,7 @@ Tämän jälkeen lisää seuraavat asetukset ulkoisen työkalun konfigurointinä
 * Työkalun nimi: Tukki-tikettijärjestelmä
 * LTI version: LTI 1.0/1.1
 * Oletusnäyttötapa: "Uusi ikkuna" TAI "Nykyinen ikkuna"
-  * **HUOM!** Jos oletusnäyttötavaksi asettaa "Upotettu" tai "Upotettu ilman lohkoja", niin tällöin selain asettaa kolmannen osapuolen evästeet. Tämä taas aiheuttaa sen, ettei työkalu toimi selaimilla, joissa ne on oletuksena estetty. Tällä hetkellä sellaisia selaimia ovat Applen Safari, monet mobiiliselaimet ja monien selaimien yksityisen selaamisen tila. 
+  * **HUOM!** Jos oletusnäyttötavaksi asettaa "Upotettu" tai "Upotettu ilman lohkoja", niin tällöin selain asettaa kolmannen osapuolen evästeet. Tämä taas aiheuttaa sen, ettei työkalu toimi selaimilla, joissa ne on oletuksena estetty. Tällä hetkellä sellaisia selaimia ovat ainakin Applen Safari, monet mobiiliselaimet ja monien selaimien yksityisen selaamisen tila. 
 
 Seuraavat asetukset saat järjestelmän ylläpitäjiltä, kun pyydät Tukki-tikettijärjestelmän käyttöön vaadittavat parametrit:
 * Työkalun URL-osoite
