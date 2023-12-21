@@ -4,7 +4,7 @@ Profiilisivulle pääsee päävalikon kautta klikkaamalla **Profiili**-painikett
 
 ## Henkilökohtaiset tiedot
 
-Sivulla näkyy **Henkilökohtaiset tiedot**-kohdassa käyttäjän nimi ja sähköpostiosoite. Näitä tietoja ei voi muokata.
+Sivulla näkyy **Henkilökohtaiset tiedot**-kohdassa käyttäjän nimi ja sähköpostiosoite. Näitä tietoja ei voi muokata, vaan ne päivittyvät automaattisesti Moodlen tietojen mukaan.
 
 ## Sähköpostiasetukset
 
